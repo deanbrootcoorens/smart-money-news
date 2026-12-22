@@ -1,20 +1,20 @@
 {
  "v": 1,
- "at": "2026-12-22T08:27:00+01:00",
+ "at": "2026-12-22T15:18:10+01:00",
  "bias": "bear",
- "price": 3598,
- "chg": -0.6,
+ "price": 3591,
+ "chg": -0.7,
  "drivers": [
   {
    "k": "fed",
    "v": "4–4.25%",
    "t": "bear",
    "w": {
-    "nl": "Verhoogd op 9 december. De markt ziet ongeveer 85% kans op nog een verhoging in januari.",
-    "en": "Raised on 9 December. Markets see about an 85% chance of another hike in January.",
-    "fr": "Relevé le 9 décembre. Le marché voit environ 85 % de chances d'une nouvelle hausse en janvier.",
-    "de": "Am 9. Dezember erhöht. Der Markt sieht rund 85 % Chance auf eine weitere Erhöhung im Januar.",
-    "es": "Subió el 9 de diciembre. El mercado ve un 85 % de probabilidad de otra subida en enero."
+    "nl": "Verhoogd op 9 december. De markt ziet ongeveer 85% kans op nog een verhoging in januari en 62% op nog een in maart.",
+    "en": "Raised on 9 December. Markets see about an 85% chance of another hike in January and 62% of one more in March.",
+    "fr": "Relevé le 9 décembre. Le marché voit environ 85 % de chances d'une hausse en janvier et 62 % d'une autre en mars.",
+    "de": "Am 9. Dezember erhöht. Der Markt sieht rund 85 % Chance auf eine Erhöhung im Januar und 62 % auf noch eine im März.",
+    "es": "Subió el 9 de diciembre. El mercado ve un 85 % de probabilidad de otra subida en enero y un 62 % de una más en marzo."
    }
   },
   {
@@ -43,14 +43,14 @@
   },
   {
    "k": "dxy",
-   "v": "106.3",
+   "v": "106.2",
    "t": "bear",
    "w": {
-    "nl": "Dicht bij het hoogste punt in 21 maanden. Een sterke dollar maakt goud duurder voor de rest van de wereld.",
-    "en": "Close to a 21-month high. A strong dollar makes gold more expensive for the rest of the world.",
-    "fr": "Proche d'un sommet de 21 mois. Un dollar fort rend l'or plus cher pour le reste du monde.",
-    "de": "Nahe am 21-Monats-Hoch. Ein starker Dollar macht Gold für den Rest der Welt teurer.",
-    "es": "Cerca de máximos de 21 meses. Un dólar fuerte encarece el oro para el resto del mundo."
+    "nl": "Iets lager dan vanochtend, maar nog dicht bij de top van 21 maanden. Een sterke dollar maakt goud duurder voor de rest van de wereld.",
+    "en": "Slightly lower than this morning, but still close to a 21-month high. A strong dollar makes gold more expensive for the rest of the world.",
+    "fr": "Un peu plus bas que ce matin, mais proche du sommet de 21 mois. Un dollar fort rend l'or plus cher pour le reste du monde.",
+    "de": "Etwas tiefer als heute Morgen, aber nahe am 21-Monats-Hoch. Ein starker Dollar macht Gold für den Rest der Welt teurer.",
+    "es": "Algo más bajo que esta mañana, pero cerca de máximos de 21 meses. Un dólar fuerte encarece el oro para el resto del mundo."
    }
   },
   {
@@ -80,25 +80,18 @@
  ],
  "news": [
   {
-   "nl": "Goud zakte vanochtend onder $3.600, het laagste punt sinds 2 december. Nu staat het rond $3.598.",
-   "en": "Gold fell below $3,600 this morning, its lowest since 2 December. It is now around $3,598.",
-   "fr": "L'or est passé sous 3 600 $ ce matin, son plus bas depuis le 2 décembre. Il vaut maintenant environ 3 598 $.",
-   "de": "Gold fiel heute Morgen unter 3.600 $, den tiefsten Stand seit dem 2. Dezember. Jetzt steht es bei rund 3.598 $.",
-   "es": "El oro cayó esta mañana por debajo de 3.600 $, su mínimo desde el 2 de diciembre. Ahora ronda los 3.598 $."
+   "nl": "Goud blijft onder $3.600. Vanmiddag staat het rond $3.591, ongeveer 0,7% lager dan gisteren.",
+   "en": "Gold stays below $3,600. This afternoon it is around $3,591, about 0.7% lower than yesterday.",
+   "fr": "L'or reste sous 3 600 $. Cet après-midi, il vaut environ 3 591 $, soit 0,7 % de moins qu'hier.",
+   "de": "Gold bleibt unter 3.600 $. Heute Nachmittag steht es bei rund 3.591 $, etwa 0,7 % tiefer als gestern.",
+   "es": "El oro sigue por debajo de 3.600 $. Esta tarde ronda los 3.591 $, un 0,7 % menos que ayer."
   },
   {
-   "nl": "De Amerikaanse 10-jaarsrente blijft boven 5%. Dat is nu de grootste rem op goud.",
-   "en": "The US 10-year yield stays above 5%. That is the biggest brake on gold right now.",
-   "fr": "Le taux américain à 10 ans reste au-dessus de 5 %. C'est le plus grand frein pour l'or.",
-   "de": "Die US-Rendite für 10 Jahre bleibt über 5 %. Das ist gerade die größte Bremse für Gold.",
-   "es": "El rendimiento de EE. UU. a 10 años sigue por encima del 5 %. Es ahora el mayor freno del oro."
-  },
-  {
-   "nl": "Er zijn nieuwe aanvallen op schepen bij de Straat van Hormuz. Toch vluchten beleggers niet naar goud.",
-   "en": "There are new attacks on ships near the Strait of Hormuz. Still, investors are not fleeing to gold.",
-   "fr": "De nouvelles attaques ont visé des navires près du détroit d'Ormuz. Pourtant, les investisseurs ne fuient pas vers l'or.",
-   "de": "Es gibt neue Angriffe auf Schiffe nahe der Straße von Hormus. Trotzdem flüchten Anleger nicht in Gold.",
-   "es": "Hay nuevos ataques a barcos cerca del estrecho de Ormuz. Aun así, los inversores no huyen hacia el oro."
+   "nl": "Olie stijgt voor de vijfde dag op rij, tot ongeveer $82. Dat voedt de angst voor inflatie en houdt de rente hoog.",
+   "en": "Oil is up for the fifth day in a row, to about $82. That feeds inflation fears and keeps yields high.",
+   "fr": "Le pétrole monte pour le cinquième jour de suite, à environ 82 $. Cela nourrit la peur de l'inflation et garde les taux élevés.",
+   "de": "Öl steigt den fünften Tag in Folge, auf rund 82 $. Das nährt die Angst vor Inflation und hält die Zinsen hoch.",
+   "es": "El petróleo sube por quinto día seguido, hasta unos 82 $. Eso alimenta el miedo a la inflación y mantiene altos los tipos."
   }
  ],
  "watch": {
@@ -228,6 +221,14 @@
  ],
  "src": [
   {
+   "n": "XE",
+   "u": "https://www.xe.com/currencycharts/?from=XAU&to=USD"
+  },
+  {
+   "n": "TMGM",
+   "u": "https://www.tmgm.com/en-in/analysis/market-news/article/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112"
+  },
+  {
    "n": "Korea Times (Reuters)",
    "u": "https://www.koreatimes.co.kr/world/20261222/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
   },
@@ -262,11 +263,11 @@
  ],
  "dir": {
   "w": {
-   "nl": "De richting blijft omlaag. Goud is door $3.600 gezakt, de rente staat boven 5% en de dollar is sterk. Een prik onder $3.600 is nog geen echte breuk: kijk waar de dag sluit.",
-   "en": "The direction stays down. Gold fell through $3,600, yields are above 5% and the dollar is strong. A dip below $3,600 is not a real break yet: watch where the day closes.",
-   "fr": "La direction reste à la baisse. L'or est passé sous 3 600 $, les taux dépassent 5 % et le dollar est fort. Un passage sous 3 600 $ n'est pas encore une vraie cassure : regarde où le jour clôture.",
-   "de": "Die Richtung bleibt abwärts. Gold fiel durch 3.600 $, die Zinsen liegen über 5 % und der Dollar ist stark. Ein Stich unter 3.600 $ ist noch kein echter Bruch: Achte darauf, wo der Tag schließt.",
-   "es": "La dirección sigue siendo bajista. El oro perdió los 3.600 $, los tipos superan el 5 % y el dólar está fuerte. Un pinchazo bajo 3.600 $ aún no es una ruptura real: mira dónde cierra el día."
+   "nl": "De richting blijft omlaag. Goud raakt voorlopig niet terug boven $3.600, de rente staat rond 5% en de Fed blijft streng. De dollar zakte iets, maar dat hielp goud niet.",
+   "en": "The direction stays down. Gold is not getting back above $3,600 for now, yields are around 5% and the Fed stays strict. The dollar eased a little, but that did not help gold.",
+   "fr": "La direction reste à la baisse. L'or ne repasse pas au-dessus de 3 600 $ pour l'instant, les taux sont autour de 5 % et la Fed reste stricte. Le dollar a un peu baissé, mais cela n'a pas aidé l'or.",
+   "de": "Die Richtung bleibt abwärts. Gold kommt vorerst nicht über 3.600 $ zurück, die Zinsen liegen bei rund 5 % und die Fed bleibt streng. Der Dollar gab etwas nach, aber das half Gold nicht.",
+   "es": "La dirección sigue siendo bajista. El oro no recupera por ahora los 3.600 $, los tipos rondan el 5 % y la Fed sigue dura. El dólar cedió algo, pero eso no ayudó al oro."
   },
   "dn": {
    "nl": "goud de dag onder $3.600 sluit, of als Core PCE morgen hoger uitkomt dan 0,2%. De volgende steun ligt rond $3.576.",
