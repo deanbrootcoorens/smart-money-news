@@ -1,20 +1,20 @@
 {
  "v": 1,
- "at": "2026-12-22T21:02:23+01:00",
+ "at": "2026-12-23T08:11:03+01:00",
  "bias": "bear",
- "price": 3591,
- "chg": -0.8,
+ "price": 3602,
+ "chg": 0.1,
  "drivers": [
   {
    "k": "fed",
    "v": "4–4.25%",
    "t": "bear",
    "w": {
-    "nl": "Verhoogd op 9 december. De markt ziet nog 83% kans op een verhoging in januari, iets minder dan de 85% van vanmiddag.",
-    "en": "Raised on 9 December. Markets see an 83% chance of a hike in January, slightly less than the 85% of this afternoon.",
-    "fr": "Relevé le 9 décembre. Le marché voit 83 % de chances d'une hausse en janvier, un peu moins que les 85 % de cet après-midi.",
-    "de": "Am 9. Dezember erhöht. Der Markt sieht 83 % Chance auf eine Erhöhung im Januar, etwas weniger als die 85 % vom Nachmittag.",
-    "es": "Subió el 9 de diciembre. El mercado ve un 83 % de probabilidad de subida en enero, algo menos que el 85 % de esta tarde."
+    "nl": "Verhoogd op 9 december. De markt ziet ruim 80% kans op nog een verhoging in januari en ongeveer 60% op een in maart.",
+    "en": "Raised on 9 December. Markets see over an 80% chance of another hike in January and about 60% of one in March.",
+    "fr": "Relevé le 9 décembre. Le marché voit plus de 80 % de chances d'une hausse en janvier et environ 60 % d'une autre en mars.",
+    "de": "Am 9. Dezember erhöht. Der Markt sieht über 80 % Chance auf eine Erhöhung im Januar und rund 60 % auf eine im März.",
+    "es": "Subió el 9 de diciembre. El mercado ve más del 80 % de probabilidad de otra subida en enero y cerca del 60 % de una en marzo."
    }
   },
   {
@@ -31,14 +31,14 @@
   },
   {
    "k": "y10",
-   "v": "5.01%",
+   "v": "5.02%",
    "t": "bear",
    "w": {
-    "nl": "Hoogste slot sinds 4 december. Zoveel rente maakt goud minder aantrekkelijk.",
-    "en": "Highest close since 4 December. That much yield makes gold less attractive.",
-    "fr": "Plus haute clôture depuis le 4 décembre. Un tel taux rend l'or moins attrayant.",
-    "de": "Höchster Schluss seit dem 4. Dezember. So viel Zins macht Gold weniger attraktiv.",
-    "es": "Cierre más alto desde el 4 de diciembre. Un tipo así resta atractivo al oro."
+    "nl": "Dinsdag bleef de rente boven 5%, zelfs na een zwak cijfer. Zoveel rente maakt goud minder aantrekkelijk.",
+    "en": "Yields stayed above 5% on Tuesday, even after a weak number. That much yield makes gold less attractive.",
+    "fr": "Mardi, le taux est resté au-dessus de 5 %, même après un chiffre faible. Un tel taux rend l'or moins attrayant.",
+    "de": "Am Dienstag blieb die Rendite über 5 %, selbst nach einer schwachen Zahl. So viel Zins macht Gold weniger attraktiv.",
+    "es": "El martes el rendimiento siguió por encima del 5 %, incluso tras un dato débil. Un tipo así resta atractivo al oro."
    }
   },
   {
@@ -80,40 +80,33 @@
  ],
  "news": [
   {
-   "nl": "Goud zakt weer onder $3.600, naar ongeveer $3.591. Eerder vandaag raakte het $3.568, het laagste punt sinds 27 november.",
-   "en": "Gold is back below $3,600, at about $3,591. Earlier today it touched $3,568, its lowest since 27 November.",
-   "fr": "L'or repasse sous 3 600 $, à environ 3 591 $. Plus tôt aujourd'hui, il a touché 3 568 $, son plus bas depuis le 27 novembre.",
-   "de": "Gold fällt wieder unter 3.600 $, auf rund 3.591 $. Früher am Tag erreichte es 3.568 $, den tiefsten Stand seit dem 27. November.",
-   "es": "El oro vuelve a bajar de 3.600 $, hasta unos 3.591 $. Antes tocó hoy los 3.568 $, su mínimo desde el 27 de noviembre."
+   "nl": "Goud was vannacht rustig en staat rond $3.602. Iedereen wacht op Core PCE vanmiddag om 14:30, het grote inflatiecijfer.",
+   "en": "Gold was calm overnight and is around $3,602. Everyone is waiting for Core PCE at 14:30 this afternoon, the big inflation number.",
+   "fr": "L'or est resté calme cette nuit, vers 3 602 $. Tout le monde attend le Core PCE cet après-midi à 14:30, le grand chiffre d'inflation.",
+   "de": "Gold war über Nacht ruhig und steht bei rund 3.602 $. Alle warten auf Core PCE heute um 14:30, die große Inflationszahl.",
+   "es": "El oro estuvo tranquilo esta noche y ronda los 3.602 $. Todos esperan el Core PCE de esta tarde a las 14:30, el gran dato de inflación."
   },
   {
-   "nl": "Olie steeg vandaag meer dan 3%, tot ongeveer $84, door nieuwe aanvallen op tankers bij de Straat van Hormuz.",
-   "en": "Oil rose more than 3% today, to about $84, after new attacks on tankers near the Strait of Hormuz.",
-   "fr": "Le pétrole a pris plus de 3 % aujourd'hui, à environ 84 $, après de nouvelles attaques de pétroliers près du détroit d'Ormuz.",
-   "de": "Öl stieg heute um mehr als 3 % auf rund 84 $, nach neuen Angriffen auf Tanker nahe der Straße von Hormus.",
-   "es": "El petróleo subió hoy más de un 3 %, hasta unos 84 $, tras nuevos ataques a petroleros cerca del estrecho de Ormuz."
-  },
-  {
-   "nl": "De veiling van staatsobligaties om 19:00 trok veel kopers. Dat gaf dus geen nieuwe schok in de rente.",
-   "en": "The government bond auction at 19:00 drew many buyers. So it caused no new shock in yields.",
-   "fr": "La vente d'obligations d'État de 19:00 a attiré beaucoup d'acheteurs. Pas de nouveau choc sur les taux, donc.",
-   "de": "Die Auktion von Staatsanleihen um 19:00 zog viele Käufer an. Es gab also keinen neuen Schock bei den Zinsen.",
-   "es": "La subasta de bonos de las 19:00 atrajo a muchos compradores. Así que no hubo un nuevo susto en los tipos."
+   "nl": "De Amerikaanse rente bleef gisteren boven 5%, ook al viel het consumentenvertrouwen zwaar tegen. Dure olie houdt de angst voor inflatie levend.",
+   "en": "US yields stayed above 5% yesterday, even though consumer confidence was very weak. Costly oil keeps inflation fears alive.",
+   "fr": "Les taux américains sont restés au-dessus de 5 % hier, malgré une confiance des consommateurs très faible. Le pétrole cher entretient la peur de l'inflation.",
+   "de": "Die US-Zinsen blieben gestern über 5 %, obwohl das Verbrauchervertrauen sehr schwach war. Teures Öl hält die Angst vor Inflation wach.",
+   "es": "Los tipos de EE. UU. siguieron ayer sobre el 5 %, pese a una confianza del consumidor muy floja. El petróleo caro mantiene vivo el miedo a la inflación."
   }
  ],
  "watch": {
-  "nl": "Morgen om 14:30 komt Core PCE, de favoriete inflatiemeter van de Fed. Verwacht is 0,2% per maand, na 0,3% vorige keer. Tegelijk komt de groei van het derde kwartaal. Er zijn weinig handelaars voor Kerstmis, dus de prijs kan plots springen.",
-  "en": "Tomorrow at 14:30 comes Core PCE, the Fed's favourite inflation gauge. Expected is 0.2% for the month, after 0.3% last time. Third-quarter growth comes at the same time. Few traders are active before Christmas, so price can jump suddenly.",
-  "fr": "Demain à 14:30, le Core PCE, la mesure d'inflation préférée de la Fed. Attendu : 0,2 % sur un mois, après 0,3 %. La croissance du 3e trimestre sort en même temps. Peu de traders avant Noël, donc le prix peut bondir.",
-  "de": "Morgen um 14:30 kommt Core PCE, das liebste Inflationsmaß der Fed. Erwartet werden 0,2 % im Monat, nach 0,3 %. Gleichzeitig kommt das Wachstum im dritten Quartal. Vor Weihnachten handeln wenige, der Kurs kann also plötzlich springen.",
-  "es": "Mañana a las 14:30 sale el Core PCE, la medida de inflación favorita de la Fed. Se espera 0,2 % mensual, tras 0,3 %. A la vez sale el crecimiento del tercer trimestre. Hay pocos traders antes de Navidad y el precio puede saltar."
+  "nl": "Om 14:30 komen Core PCE, de groei van het derde kwartaal en de bestellingen van duurzame goederen tegelijk uit. Goud kan dan eerst alle kanten op schieten. Voor Kerstmis zijn er ook weinig handelaars, dus kaarsen kunnen groot zijn.",
+  "en": "At 14:30 Core PCE, third-quarter growth and durable goods orders come out together. Gold can shoot in every direction at first. Few traders are active before Christmas, so candles can be large.",
+  "fr": "À 14:30, le Core PCE, la croissance du 3e trimestre et les commandes de biens durables sortent ensemble. L'or peut d'abord partir dans tous les sens. Peu de traders avant Noël, donc les bougies peuvent être grandes.",
+  "de": "Um 14:30 kommen Core PCE, das Wachstum im dritten Quartal und die Aufträge für langlebige Güter zugleich. Gold kann erst in alle Richtungen schießen. Vor Weihnachten handeln wenige, Kerzen können also groß sein.",
+  "es": "A las 14:30 salen a la vez el Core PCE, el crecimiento del tercer trimestre y los pedidos de bienes duraderos. El oro puede dispararse primero en cualquier dirección. Hay pocos traders antes de Navidad y las velas pueden ser grandes."
  },
  "lesson": {
-  "nl": "Vandaag kwam er slecht nieuws voor de economie, en toch zakte goud. Dure olie en een hoge rente wogen zwaarder. Eén cijfer verandert zelden de richting.",
-  "en": "Today brought bad news for the economy, yet gold fell. Costly oil and high yields weighed more. One number rarely changes the direction.",
-  "fr": "Aujourd'hui, mauvaise nouvelle pour l'économie, et pourtant l'or a baissé. Le pétrole cher et les taux élevés ont pesé plus. Un seul chiffre change rarement la direction.",
-  "de": "Heute gab es schlechte News für die Wirtschaft, und doch fiel Gold. Teures Öl und hohe Zinsen wogen schwerer. Eine Zahl ändert selten die Richtung.",
-  "es": "Hoy hubo malas noticias para la economía y aun así el oro bajó. El petróleo caro y los tipos altos pesaron más. Un solo dato rara vez cambia la dirección."
+  "nl": "Is het vlak voor groot nieuws stil? Dan wacht de markt af. Die stilte zegt niets over de richting die na het cijfer komt.",
+  "en": "Is it quiet just before big news? Then the market is waiting. That silence says nothing about the direction after the number.",
+  "fr": "C'est calme juste avant une grande nouvelle ? Le marché attend. Ce calme ne dit rien de la direction après le chiffre.",
+  "de": "Ist es kurz vor großen News still? Dann wartet der Markt ab. Diese Stille sagt nichts über die Richtung nach der Zahl.",
+  "es": "¿Hay calma justo antes de una gran noticia? El mercado está esperando. Esa calma no dice nada sobre la dirección tras el dato."
  },
  "levels": [
   {
@@ -153,11 +146,11 @@
    "p": 3568,
    "k": "s",
    "w": {
-    "nl": "Laagste punt van vandaag",
-    "en": "Today's low",
-    "fr": "Plus bas du jour",
-    "de": "Tief von heute",
-    "es": "Mínimo de hoy"
+    "nl": "Laagste punt van dinsdag",
+    "en": "Tuesday's low",
+    "fr": "Plus bas de mardi",
+    "de": "Tief vom Dienstag",
+    "es": "Mínimo del martes"
    }
   },
   {
@@ -185,20 +178,6 @@
  ],
  "cal": [
   {
-   "at": "2026-12-22T16:00:00+01:00",
-   "i": "l",
-   "n": {
-    "nl": "Consumentenvertrouwen VS",
-    "en": "US consumer confidence",
-    "fr": "Confiance des consommateurs US",
-    "de": "US-Verbrauchervertrauen",
-    "es": "Confianza del consumidor EE. UU."
-   },
-   "fc": "101.6",
-   "pv": "102.4",
-   "ac": "92.2"
-  },
-  {
    "at": "2026-12-23T14:30:00+01:00",
    "i": "h",
    "n": {
@@ -222,7 +201,7 @@
     "es": "GDP tercer trimestre, versión final"
    },
    "fc": "4.3%",
-   "pv": ""
+   "pv": "4.3%"
   },
   {
    "at": "2027-01-27T20:00:00+01:00",
@@ -240,70 +219,66 @@
  ],
  "src": [
   {
+   "n": "Samaa (Reuters)",
+   "u": "https://www.samaa.tv/2087362751-gold-prices-steady-23-dec-2026"
+  },
+  {
+   "n": "DSIJ",
+   "u": "https://insights.dsij.in/dsijarticledetail/gold-price-today-is-the-correction-pausing-61149"
+  },
+  {
+   "n": "Babypips",
+   "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+  },
+  {
+   "n": "FinScans",
+   "u": "https://finscans.com/news/2026/12/23/gold-holds-near-3600-as-markets-await-us-inflation-data-for"
+  },
+  {
+   "n": "Admirals",
+   "u": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026"
+  },
+  {
    "n": "FXEmpire",
    "u": "https://www.fxempire.com/forecasts/article/gold-news-oil-driven-inflation-fears-keep-spot-gold-under-pressure-ahead-of-pce-1654393"
-  },
-  {
-   "n": "Finwire",
-   "u": "https://finwire.io/news/stock-markets-news/gold-hits-more-than-three-week-low-as-oil-driven-inflation-fears-lift-yields"
-  },
-  {
-   "n": "TheStreet",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-22"
-  },
-  {
-   "n": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-sells-usd-13bln-of-20-year-bonds-tails-01bps"
-  },
-  {
-   "n": "Kitco",
-   "u": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922"
   },
   {
    "n": "The Conference Board",
    "u": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
   },
   {
-   "n": "FX Leaders",
-   "u": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
-  },
-  {
    "n": "BLS",
    "u": "https://www.bls.gov/news.release/empsit.nr0.htm"
-  },
-  {
-   "n": "Trading Economics",
-   "u": "https://tradingeconomics.com/united-states/calendar"
   }
  ],
  "dir": {
   "w": {
-   "nl": "De richting blijft omlaag. Het herstel boven $3.600 hield geen stand, en duurdere olie voedt de angst voor inflatie. De rente staat nog rond 5%. Core PCE beslist morgen waarschijnlijk over de volgende stap.",
-   "en": "The direction stays down. The recovery above $3,600 did not hold, and costlier oil feeds inflation fears. Yields are still around 5%. Core PCE will probably decide the next step tomorrow.",
-   "fr": "La direction reste à la baisse. La reprise au-dessus de 3 600 $ n'a pas tenu, et le pétrole plus cher nourrit la peur de l'inflation. Les taux restent vers 5 %. Le Core PCE décidera sans doute de la suite demain.",
-   "de": "Die Richtung bleibt abwärts. Die Erholung über 3.600 $ hielt nicht, und teureres Öl nährt die Angst vor Inflation. Die Zinsen liegen noch bei rund 5 %. Core PCE entscheidet morgen wohl über den nächsten Schritt.",
-   "es": "La dirección sigue siendo bajista. La recuperación sobre 3.600 $ no aguantó, y el petróleo más caro alimenta el miedo a la inflación. Los tipos siguen en torno al 5 %. El Core PCE decidirá mañana probablemente el siguiente paso."
+   "nl": "De richting blijft omlaag: de rente staat boven 5%, olie is duur en de Fed blijft streng. Goud houdt zich wel vast rond $3.600. Core PCE beslist vandaag waarschijnlijk welke kant het op gaat.",
+   "en": "The direction stays down: yields are above 5%, oil is costly and the Fed stays strict. Gold is holding around $3,600, though. Core PCE will probably decide today which way it goes.",
+   "fr": "La direction reste à la baisse : les taux dépassent 5 %, le pétrole est cher et la Fed reste stricte. L'or tient pourtant autour de 3 600 $. Le Core PCE décidera sans doute aujourd'hui de la suite.",
+   "de": "Die Richtung bleibt abwärts: Die Zinsen liegen über 5 %, Öl ist teuer und die Fed bleibt streng. Gold hält sich aber bei rund 3.600 $. Core PCE entscheidet heute wohl, wohin es geht.",
+   "es": "La dirección sigue siendo bajista: los tipos superan el 5 %, el petróleo está caro y la Fed sigue dura. Aun así, el oro aguanta en torno a 3.600 $. El Core PCE decidirá hoy probablemente hacia dónde va."
   },
   "dn": {
-   "nl": "goud onder $3.568 zakt, of als Core PCE morgen hoger uitkomt dan 0,2%. De volgende steun ligt dan rond $3.527.",
-   "en": "gold falls below $3,568, or Core PCE tomorrow comes in above 0.2%. The next support is then around $3,527.",
-   "fr": "l'or passe sous 3 568 $, ou si le Core PCE de demain dépasse 0,2 %. Le prochain support est alors vers 3 527 $.",
-   "de": "Gold unter 3.568 $ fällt oder Core PCE morgen über 0,2 % liegt. Die nächste Unterstützung liegt dann bei rund 3.527 $.",
-   "es": "el oro cae por debajo de 3.568 $, o el Core PCE de mañana supera el 0,2 %. El siguiente soporte ronda entonces los 3.527 $."
+   "nl": "Core PCE uitkomt op 0,3% of meer, of als goud onder $3.568 zakt. De volgende steun ligt dan rond $3.527.",
+   "en": "Core PCE comes in at 0.3% or more, or gold falls below $3,568. The next support is then around $3,527.",
+   "fr": "le Core PCE sort à 0,3 % ou plus, ou si l'or passe sous 3 568 $. Le prochain support est alors vers 3 527 $.",
+   "de": "Core PCE bei 0,3 % oder mehr liegt oder Gold unter 3.568 $ fällt. Die nächste Unterstützung liegt dann bei rund 3.527 $.",
+   "es": "el Core PCE sale en 0,3 % o más, o el oro cae por debajo de 3.568 $. El siguiente soporte ronda entonces los 3.527 $."
   },
   "up": {
-   "nl": "goud boven $3.625 klimt en daar blijft, en de rente onder 5% zakt. Een Core PCE onder 0,2% kan daarbij helpen.",
-   "en": "gold climbs above $3,625 and stays there, and yields fall under 5%. A Core PCE below 0.2% can help with that.",
-   "fr": "l'or repasse au-dessus de 3 625 $ et y reste, et que les taux tombent sous 5 %. Un Core PCE sous 0,2 % peut y aider.",
-   "de": "Gold über 3.625 $ steigt und dort bleibt und die Zinsen unter 5 % fallen. Ein Core PCE unter 0,2 % kann dabei helfen.",
-   "es": "el oro supera 3.625 $ y se mantiene ahí, y los tipos bajan del 5 %. Un Core PCE por debajo del 0,2 % puede ayudar."
+   "nl": "Core PCE lager uitkomt dan 0,2%, de rente onder 5% zakt en goud boven $3.625 blijft.",
+   "en": "Core PCE comes in below 0.2%, yields fall under 5% and gold stays above $3,625.",
+   "fr": "le Core PCE sort sous 0,2 %, que les taux tombent sous 5 % et que l'or reste au-dessus de 3 625 $.",
+   "de": "Core PCE unter 0,2 % liegt, die Zinsen unter 5 % fallen und Gold über 3.625 $ bleibt.",
+   "es": "el Core PCE sale por debajo del 0,2 %, los tipos bajan del 5 % y el oro se mantiene sobre 3.625 $."
   },
   "wt": {
-   "nl": "goud tussen $3.568 en $3.625 blijft hangen, en zeker vlak voor Core PCE morgen om 14:30.",
-   "en": "gold stays stuck between $3,568 and $3,625, and certainly just before Core PCE tomorrow at 14:30.",
-   "fr": "l'or reste bloqué entre 3 568 $ et 3 625 $, et surtout juste avant le Core PCE de demain à 14:30.",
-   "de": "Gold zwischen 3.568 $ und 3.625 $ feststeckt, und vor allem kurz vor Core PCE morgen um 14:30.",
-   "es": "el oro sigue atascado entre 3.568 $ y 3.625 $, y sobre todo justo antes del Core PCE de mañana a las 14:30."
+   "nl": "het nog geen 14:30 is, of als Core PCE precies op 0,2% uitkomt en goud tussen $3.568 en $3.625 blijft.",
+   "en": "it is not yet 14:30, or if Core PCE comes in at exactly 0.2% and gold stays between $3,568 and $3,625.",
+   "fr": "il n'est pas encore 14:30, ou si le Core PCE sort pile à 0,2 % et que l'or reste entre 3 568 $ et 3 625 $.",
+   "de": "es noch nicht 14:30 ist oder Core PCE genau bei 0,2 % liegt und Gold zwischen 3.568 $ und 3.625 $ bleibt.",
+   "es": "aún no son las 14:30, o si el Core PCE sale justo en 0,2 % y el oro sigue entre 3.568 $ y 3.625 $."
   }
  }
 }
