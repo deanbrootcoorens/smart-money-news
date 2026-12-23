@@ -1,9 +1,9 @@
 {
  "v": 1,
- "at": "2026-12-23T15:11:30+01:00",
+ "at": "2026-12-23T17:01:08+01:00",
  "bias": "bear",
- "price": 3583,
- "chg": -0.4,
+ "price": 3581,
+ "chg": -0.5,
  "drivers": [
   {
    "k": "fed",
@@ -31,7 +31,7 @@
   },
   {
    "k": "y10",
-   "v": "5.03%",
+   "v": "5.02%",
    "t": "bear",
    "w": {
     "nl": "De rente zakte niet na de cijfers en blijft boven 5%. Zoveel rente maakt goud minder aantrekkelijk.",
@@ -43,7 +43,7 @@
   },
   {
    "k": "dxy",
-   "v": "106.4",
+   "v": "106.3",
    "t": "bear",
    "w": {
     "nl": "Bleef stevig na de cijfers en staat dicht bij de top van 21 maanden. Een sterke dollar maakt goud duurder voor de rest van de wereld.",
@@ -58,11 +58,11 @@
    "v": "4.3%",
    "t": "bear",
    "w": {
-    "nl": "Zo sterk groeide de economie in het derde kwartaal, op jaarbasis. De bestellingen van duurzame goederen zakten in november wel met 1,6%.",
-    "en": "That is how fast the economy grew in the third quarter, at an annual rate. Durable goods orders did fall 1.6% in November.",
-    "fr": "C'est la croissance du 3e trimestre, en rythme annuel. Les commandes de biens durables ont toutefois baissé de 1,6 % en novembre.",
-    "de": "So stark wuchs die Wirtschaft im dritten Quartal, aufs Jahr gerechnet. Die Aufträge für langlebige Güter fielen im November aber um 1,6 %.",
-    "es": "Así creció la economía en el tercer trimestre, a ritmo anual. Los pedidos de bienes duraderos sí bajaron un 1,6 % en noviembre."
+    "nl": "Zo sterk groeide de economie in het derde kwartaal, op jaarbasis. Maar de verkoop van nieuwe huizen viel in november terug.",
+    "en": "That is how fast the economy grew in the third quarter, at an annual rate. But new home sales dropped in November.",
+    "fr": "C'est la croissance du 3e trimestre, en rythme annuel. Mais les ventes de logements neufs ont chuté en novembre.",
+    "de": "So stark wuchs die Wirtschaft im dritten Quartal, aufs Jahr gerechnet. Doch die Verkäufe neuer Häuser brachen im November ein.",
+    "es": "Así creció la economía en el tercer trimestre, a ritmo anual. Pero las ventas de viviendas nuevas cayeron en noviembre."
    }
   },
   {
@@ -80,40 +80,40 @@
  ],
  "news": [
   {
-   "nl": "Core PCE kwam uit op 0,2% per maand, precies zoals verwacht. Toch zakte goud, naar ongeveer $3.583.",
-   "en": "Core PCE came in at 0.2% for the month, exactly as expected. Still, gold fell, to about $3,583.",
-   "fr": "Le Core PCE est sorti à 0,2 % sur un mois, pile comme attendu. L'or a pourtant baissé, à environ 3 583 $.",
-   "de": "Core PCE lag bei 0,2 % im Monat, genau wie erwartet. Trotzdem fiel Gold, auf rund 3.583 $.",
-   "es": "El Core PCE salió en 0,2 % mensual, justo lo esperado. Aun así, el oro bajó, hasta unos 3.583 $."
+   "nl": "Goud raakte vandaag $3.568, bijna exact de bodem van dinsdag. Die hield voorlopig: om 16:43 stond goud rond $3.581.",
+   "en": "Gold touched $3,568 today, almost exactly Tuesday's low. It held for now: at 16:43 gold was around $3,581.",
+   "fr": "L'or a touché 3 568 $ aujourd'hui, presque exactement le plus bas de mardi. Il a tenu pour l'instant : à 16:43, l'or valait environ 3 581 $.",
+   "de": "Gold erreichte heute 3.568 $, fast genau das Tief vom Dienstag. Es hielt vorerst: Um 16:43 stand Gold bei rund 3.581 $.",
+   "es": "El oro tocó hoy los 3.568 $, casi justo el mínimo del martes. De momento aguantó: a las 16:43 el oro rondaba los 3.581 $."
   },
   {
-   "nl": "De gewone PCE bleef op 3,8% per jaar, terwijl veel experten 3,7% verwachtten. De inflatie koelt dus nog niet echt af.",
-   "en": "Headline PCE stayed at 3.8% for the year, while many experts expected 3.7%. So inflation is not really cooling yet.",
-   "fr": "Le PCE global est resté à 3,8 % sur un an, alors que beaucoup d'experts attendaient 3,7 %. L'inflation ne ralentit donc pas vraiment.",
-   "de": "Der gesamte PCE blieb bei 3,8 % im Jahr, viele Experten hatten 3,7 % erwartet. Die Inflation kühlt also noch nicht wirklich ab.",
-   "es": "El PCE general siguió en 3,8 % anual, cuando muchos expertos esperaban 3,7 %. La inflación aún no se enfría de verdad."
+   "nl": "In november werden in Amerika veel minder nieuwe huizen verkocht: 562.000 per jaar, terwijl 650.000 verwacht was. De hoge rente doet dus pijn.",
+   "en": "Far fewer new homes were sold in the US in November: 562,000 a year, while 650,000 was expected. So high rates are hurting.",
+   "fr": "Bien moins de logements neufs vendus aux États-Unis en novembre : 562 000 par an, contre 650 000 attendus. Les taux élevés font donc mal.",
+   "de": "Im November wurden in den USA viel weniger neue Häuser verkauft: 562.000 im Jahr statt erwarteter 650.000. Die hohen Zinsen tun also weh.",
+   "es": "En noviembre se vendieron muchas menos viviendas nuevas en EE. UU.: 562.000 al año, frente a 650.000 esperadas. Los tipos altos hacen daño."
   },
   {
-   "nl": "De Amerikaanse economie groeide 4,3% in het derde kwartaal, zoals verwacht. Dat is sterk, dus de Fed heeft geen reden om te stoppen.",
-   "en": "The US economy grew 4.3% in the third quarter, as expected. That is strong, so the Fed has no reason to stop.",
-   "fr": "L'économie américaine a crû de 4,3 % au 3e trimestre, comme attendu. C'est solide : la Fed n'a pas de raison de s'arrêter.",
-   "de": "Die US-Wirtschaft wuchs im dritten Quartal um 4,3 %, wie erwartet. Das ist stark, die Fed hat also keinen Grund aufzuhören.",
-   "es": "La economía de EE. UU. creció un 4,3 % en el tercer trimestre, como se esperaba. Es un dato fuerte: la Fed no tiene motivo para parar."
+   "nl": "Olie zakte ongeveer 3%, tot rond $82, nadat Trump een snelle aanval op Iran uitsloot. Toch hielp dat goud niet.",
+   "en": "Oil fell about 3%, to around $82, after Trump ruled out a quick attack on Iran. Still, that did not help gold.",
+   "fr": "Le pétrole a perdu environ 3 %, vers 82 $, après que Trump a exclu une attaque rapide contre l'Iran. Cela n'a pourtant pas aidé l'or.",
+   "de": "Öl fiel um rund 3 % auf etwa 82 $, nachdem Trump einen schnellen Angriff auf Iran ausschloss. Gold half das trotzdem nicht.",
+   "es": "El petróleo cayó cerca de un 3 %, hasta unos 82 $, después de que Trump descartara un ataque inmediato a Irán. Aun así, no ayudó al oro."
   }
  ],
  "watch": {
-  "nl": "Kijk of $3.568 houdt, de bodem van dinsdag. Om 16:00 komt nog de verkoop van nieuwe huizen, een klein cijfer. Morgen sluiten de Amerikaanse beurzen vroeger en vrijdag zijn ze dicht, dus het wordt stiller.",
-  "en": "Watch whether $3,568 holds, Tuesday's low. New home sales, a small number, come at 16:00. US exchanges close early tomorrow and stay shut on Friday, so it will get quieter.",
-  "fr": "Regarde si 3 568 $ tient, le plus bas de mardi. À 16:00, les ventes de logements neufs, un petit chiffre. Les bourses américaines ferment plus tôt demain et sont fermées vendredi : ce sera plus calme.",
-  "de": "Achte darauf, ob 3.568 $ hält, das Tief vom Dienstag. Um 16:00 kommen noch die Verkäufe neuer Häuser, eine kleine Zahl. Die US-Börsen schließen morgen früher und bleiben Freitag zu, es wird also ruhiger.",
-  "es": "Mira si aguanta 3.568 $, el mínimo del martes. A las 16:00 salen las ventas de viviendas nuevas, un dato menor. Las bolsas de EE. UU. cierran antes mañana y no abren el viernes, así que habrá más calma."
+  "nl": "Kijk of $3.568 ook bij een nieuwe test houdt. Er komt vandaag geen groot cijfer meer. Morgen sluiten de Amerikaanse beurzen vroeger en vrijdag zijn ze dicht.",
+  "en": "Watch whether $3,568 also holds on a new test. No big number is left today. US exchanges close early tomorrow and stay shut on Friday.",
+  "fr": "Regarde si 3 568 $ tient aussi lors d'un nouveau test. Plus de grand chiffre aujourd'hui. Les bourses américaines ferment plus tôt demain et sont fermées vendredi.",
+  "de": "Achte darauf, ob 3.568 $ auch bei einem neuen Test hält. Heute kommt keine große Zahl mehr. Die US-Börsen schließen morgen früher und bleiben Freitag zu.",
+  "es": "Mira si 3.568 $ aguanta también otra prueba. Hoy ya no quedan datos grandes. Las bolsas de EE. UU. cierran antes mañana y no abren el viernes."
  },
  "lesson": {
-  "nl": "Kijk niet alleen naar het hoofdcijfer. Core PCE was zoals verwacht, maar de rest van het rapport was warmer. Zonder goed nieuws blijft de markt de trend volgen.",
-  "en": "Do not look only at the main number. Core PCE was as expected, but the rest of the report was hotter. Without good news the market keeps following the trend.",
-  "fr": "Ne regarde pas que le chiffre principal. Le Core PCE était conforme, mais le reste du rapport était plus chaud. Sans bonne nouvelle, le marché suit la tendance.",
-  "de": "Schau nicht nur auf die Hauptzahl. Core PCE war wie erwartet, aber der Rest des Berichts war heißer. Ohne gute News folgt der Markt weiter dem Trend.",
-  "es": "No mires solo el dato principal. El Core PCE fue el esperado, pero el resto del informe salió más caliente. Sin buenas noticias, el mercado sigue la tendencia."
+  "nl": "Raakt de prijs twee keer hetzelfde punt en houdt het? Dan is dat punt belangrijk voor de markt. Breekt het later toch, dan kan het snel gaan.",
+  "en": "Does price touch the same point twice and does it hold? Then that point matters to the market. If it breaks later, things can move fast.",
+  "fr": "Le prix touche deux fois le même point et il tient ? Ce point compte pour le marché. S'il casse plus tard, cela peut aller vite.",
+  "de": "Berührt der Kurs zweimal denselben Punkt und hält er? Dann ist dieser Punkt wichtig für den Markt. Bricht er später doch, kann es schnell gehen.",
+  "es": "¿El precio toca dos veces el mismo punto y aguanta? Ese punto importa al mercado. Si luego se rompe, puede ir rápido."
  },
  "levels": [
   {
@@ -153,11 +153,11 @@
    "p": 3568,
    "k": "s",
    "w": {
-    "nl": "Laagste punt van dinsdag",
-    "en": "Tuesday's low",
-    "fr": "Plus bas de mardi",
-    "de": "Tief vom Dienstag",
-    "es": "Mínimo del martes"
+    "nl": "Bodem van dinsdag en van vandaag",
+    "en": "Low of Tuesday and of today",
+    "fr": "Plus bas de mardi et d'aujourd'hui",
+    "de": "Tief vom Dienstag und von heute",
+    "es": "Mínimo del martes y de hoy"
    }
   },
   {
@@ -222,8 +222,9 @@
     "de": "US-Verkäufe neuer Häuser",
     "es": "Ventas de viviendas nuevas EE. UU."
    },
-   "fc": "",
-   "pv": ""
+   "fc": "650K",
+   "pv": "632K",
+   "ac": "562K"
   },
   {
    "at": "2027-01-27T20:00:00+01:00",
@@ -241,24 +242,28 @@
  ],
  "src": [
   {
-   "n": "FXEmpire",
-   "u": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685"
-  },
-  {
    "n": "Kitco",
    "u": "https://www.kitco.com/charts/gold"
   },
   {
+   "n": "Kitco News",
+   "u": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
+  },
+  {
+   "n": "Seeking Alpha",
+   "u": "https://seekingalpha.com/news/4686210-new-home-sales-plunge-in-november"
+  },
+  {
+   "n": "TheStreet",
+   "u": "https://pro.thestreet.com/stock-market-today"
+  },
+  {
+   "n": "FXEmpire",
+   "u": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685"
+  },
+  {
    "n": "StockAnalysis GDP",
    "u": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/"
-  },
-  {
-   "n": "StockAnalysis Durable Goods",
-   "u": "https://stockanalysis.com/news/us-durable-goods-orders-november-2026"
-  },
-  {
-   "n": "BigGo Finance",
-   "u": "https://finance.biggo.com/news/b119bcda-7d67-4565-b61f-e857b85c2946"
   },
   {
    "n": "BLS",
@@ -267,11 +272,11 @@
  ],
  "dir": {
   "w": {
-   "nl": "De richting blijft omlaag. Het rapport gaf de Fed geen reden om te stoppen: de inflatie blijft hoog en de economie groeit sterk. De rente staat boven 5% en de dollar is stevig. Dat drukt op goud.",
-   "en": "The direction stays down. The report gave the Fed no reason to stop: inflation stays high and the economy is growing strongly. Yields are above 5% and the dollar is firm. That weighs on gold.",
-   "fr": "La direction reste à la baisse. Le rapport ne donne à la Fed aucune raison de s'arrêter : l'inflation reste élevée et la croissance est forte. Les taux dépassent 5 % et le dollar est solide. Cela pèse sur l'or.",
-   "de": "Die Richtung bleibt abwärts. Der Bericht gab der Fed keinen Grund aufzuhören: Die Inflation bleibt hoch und die Wirtschaft wächst stark. Die Zinsen liegen über 5 % und der Dollar ist fest. Das drückt auf Gold.",
-   "es": "La dirección sigue siendo bajista. El informe no dio a la Fed motivos para parar: la inflación sigue alta y la economía crece con fuerza. Los tipos superan el 5 % y el dólar está firme. Eso pesa sobre el oro."
+   "nl": "De richting blijft omlaag. De rente staat boven 5%, de dollar is stevig en de inflatie blijft hoog. Goud steeg niet, zelfs niet met zwakke huizencijfers en goedkopere olie. Dat toont dat kopers nog voorzichtig zijn.",
+   "en": "The direction stays down. Yields are above 5%, the dollar is firm and inflation stays high. Gold did not rise, even with weak housing numbers and cheaper oil. That shows buyers are still careful.",
+   "fr": "La direction reste à la baisse. Les taux dépassent 5 %, le dollar est solide et l'inflation reste élevée. L'or n'a pas monté, même avec un immobilier faible et un pétrole moins cher. Les acheteurs restent donc prudents.",
+   "de": "Die Richtung bleibt abwärts. Die Zinsen liegen über 5 %, der Dollar ist fest und die Inflation bleibt hoch. Gold stieg nicht, trotz schwacher Hauszahlen und billigerem Öl. Das zeigt: Käufer sind noch vorsichtig.",
+   "es": "La dirección sigue siendo bajista. Los tipos superan el 5 %, el dólar está firme y la inflación sigue alta. El oro no subió ni con datos flojos de vivienda ni con el petróleo más barato. Los compradores siguen prudentes."
   },
   "dn": {
    "nl": "goud onder $3.568 zakt en daar blijft. De volgende steun ligt dan rond $3.527.",
