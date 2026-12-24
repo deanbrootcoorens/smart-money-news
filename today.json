@@ -1,9 +1,9 @@
 {
  "v": 1,
- "at": "2026-12-24T17:02:21+01:00",
+ "at": "2026-12-24T21:01:03+01:00",
  "bias": "bear",
- "price": 3632,
- "chg": 0.2,
+ "price": 3630,
+ "chg": 0.1,
  "drivers": [
   {
    "k": "fed",
@@ -80,33 +80,33 @@
  ],
  "news": [
   {
-   "nl": "Goud gaf een deel van de winst terug. Om 15:38 stond het op $3.632, nog 0,2% hoger dan gisteren.",
-   "en": "Gold gave back part of its gains. At 15:38 it was at $3,632, still 0.2% higher than yesterday.",
-   "fr": "L'or a rendu une partie de ses gains. À 15:38, il valait 3 632 $, encore 0,2 % de plus qu'hier.",
-   "de": "Gold gab einen Teil der Gewinne ab. Um 15:38 stand es bei 3.632 $, noch 0,2 % höher als gestern.",
-   "es": "El oro devolvió parte de las ganancias. A las 15:38 estaba en 3.632 $, todavía un 0,2 % más que ayer."
+   "nl": "Goud gaat Kerstmis in rond $3.630 en is op weg naar een derde weekverlies op rij. De bodem van $3.568 hield deze week wel stand.",
+   "en": "Gold heads into Christmas around $3,630, on track for a third weekly loss in a row. The $3,568 low did hold this week.",
+   "fr": "L'or aborde Noël vers 3 630 $, en route pour une troisième semaine de baisse de suite. Le plus bas de 3 568 $ a toutefois tenu cette semaine.",
+   "de": "Gold geht mit rund 3.630 $ in die Weihnachtstage und steuert auf den dritten Wochenverlust in Folge zu. Das Tief von 3.568 $ hielt diese Woche aber.",
+   "es": "El oro llega a la Navidad en torno a 3.630 $, camino de su tercera semana seguida a la baja. El mínimo de 3.568 $ sí aguantó esta semana."
   },
   {
-   "nl": "Er is vandaag geen Amerikaans nieuws en geen Fed-spreker. De dollar is iets zwakker en de rente blijft rond 5,03%.",
-   "en": "There is no US data and no Fed speaker today. The dollar is slightly weaker and yields stay around 5.03%.",
-   "fr": "Aucun chiffre américain ni discours de la Fed aujourd'hui. Le dollar est un peu plus faible et les taux restent vers 5,03 %.",
-   "de": "Heute gibt es keine US-Daten und keinen Fed-Redner. Der Dollar ist etwas schwächer und die Zinsen bleiben bei rund 5,03 %.",
-   "es": "Hoy no hay datos de EE. UU. ni habla la Fed. El dólar está algo más débil y los tipos siguen en torno al 5,03 %."
+   "nl": "De Amerikaanse beurs steeg 0,7% naar de hoogste slotstand in zes weken. Als beleggers zo gerust zijn, zoeken ze minder veiligheid in goud.",
+   "en": "The US stock market rose 0.7% to its highest close in six weeks. When investors are this calm, they look less for safety in gold.",
+   "fr": "La bourse américaine a gagné 0,7 %, à son plus haut de clôture en six semaines. Quand les investisseurs sont si sereins, ils cherchent moins la sécurité de l'or.",
+   "de": "Die US-Börse stieg um 0,7 % auf den höchsten Schlussstand seit sechs Wochen. Wenn Anleger so entspannt sind, suchen sie weniger Sicherheit in Gold.",
+   "es": "La bolsa de EE. UU. subió un 0,7 %, a su cierre más alto en seis semanas. Cuando los inversores están tan tranquilos, buscan menos refugio en el oro."
   }
  ],
  "watch": {
-  "nl": "Goudfutures sluiten om 19:45 en morgen is alles dicht. Volgende week is woensdag 30 december belangrijk: dan komen om 20:00 de notulen van de Fed. Die tonen hoe streng de Fed-leden echt zijn.",
-  "en": "Gold futures close at 19:45 and tomorrow everything is shut. Next week Wednesday 30 December matters: the Fed minutes come at 20:00. They show how strict Fed members really are.",
-  "fr": "Les futures sur l'or ferment à 19:45 et demain tout est fermé. La semaine prochaine, retiens le mercredi 30 décembre : le compte rendu de la Fed sort à 20:00. Il montre à quel point ses membres sont stricts.",
-  "de": "Gold-Futures schließen um 19:45 und morgen ist alles zu. Nächste Woche zählt Mittwoch, der 30. Dezember: Um 20:00 kommt das Fed-Protokoll. Es zeigt, wie streng die Fed-Mitglieder wirklich sind.",
-  "es": "Los futuros del oro cierran a las 19:45 y mañana todo está cerrado. La próxima semana importa el miércoles 30 de diciembre: a las 20:00 salen las actas de la Fed. Muestran lo duros que son sus miembros."
+  "nl": "Vrijdag is de markt dicht. In de nacht van zondag op maandag gaat goud weer open, en na nieuws in het weekend kan dat met een sprong zijn. Woensdag 30 december om 20:00 komen de notulen van de Fed.",
+  "en": "The market is shut on Friday. Gold reopens in the night from Sunday to Monday, and after weekend news that can be with a gap. The Fed minutes come on Wednesday 30 December at 20:00.",
+  "fr": "Le marché est fermé vendredi. L'or rouvre dans la nuit de dimanche à lundi, peut-être avec un écart si le week-end apporte des nouvelles. Le compte rendu de la Fed sort mercredi 30 décembre à 20:00.",
+  "de": "Am Freitag ist der Markt zu. Gold öffnet wieder in der Nacht von Sonntag auf Montag, nach News am Wochenende vielleicht mit einem Sprung. Das Fed-Protokoll kommt am Mittwoch, 30. Dezember, um 20:00.",
+  "es": "El viernes el mercado está cerrado. El oro reabre en la noche del domingo al lunes, quizá con un salto si hay noticias el fin de semana. Las actas de la Fed salen el miércoles 30 de diciembre a las 20:00."
  },
  "lesson": {
-  "nl": "Prikt de prijs even boven een belangrijk punt en valt hij terug? Dan is dat nog geen echte uitbraak. Wacht tot de prijs er ook boven blijft.",
-  "en": "Does price poke above a key point and fall back? Then it is not a real breakout yet. Wait until price also stays above it.",
-  "fr": "Le prix dépasse brièvement un point clé puis retombe ? Ce n'est pas encore une vraie cassure. Attends qu'il reste aussi au-dessus.",
-  "de": "Sticht der Kurs kurz über einen wichtigen Punkt und fällt zurück? Dann ist das noch kein echter Ausbruch. Warte, bis der Kurs auch darüber bleibt.",
-  "es": "¿El precio asoma por encima de un punto clave y vuelve a caer? Aún no es una ruptura real. Espera a que también se mantenga arriba."
+  "nl": "Een week is meer dan één dag. Goud steeg woensdag en donderdag, maar staat toch lager dan vorige vrijdag. Kijk altijd ook naar de grotere tijdframe.",
+  "en": "A week is more than one day. Gold rose on Wednesday and Thursday, yet it is lower than last Friday. Always look at the bigger timeframe too.",
+  "fr": "Une semaine, c'est plus qu'un jour. L'or a monté mercredi et jeudi, mais il est plus bas que vendredi dernier. Regarde toujours aussi l'unité de temps supérieure.",
+  "de": "Eine Woche ist mehr als ein Tag. Gold stieg am Mittwoch und Donnerstag, steht aber tiefer als letzten Freitag. Schau immer auch auf den größeren Zeitrahmen.",
+  "es": "Una semana es más que un día. El oro subió el miércoles y el jueves, pero está más bajo que el viernes pasado. Mira siempre también el marco temporal mayor."
  },
  "levels": [
   {
@@ -135,11 +135,11 @@
    "p": 3663,
    "k": "r",
    "w": {
-    "nl": "Hoogste punt van vandaag",
-    "en": "Today's high",
-    "fr": "Plus haut du jour",
-    "de": "Hoch von heute",
-    "es": "Máximo de hoy"
+    "nl": "Hoogste punt van donderdag",
+    "en": "Thursday's high",
+    "fr": "Plus haut de jeudi",
+    "de": "Hoch vom Donnerstag",
+    "es": "Máximo del jueves"
    }
   },
   {
@@ -236,6 +236,10 @@
    "u": "https://www.kitco.com/price/precious-metals"
   },
   {
+   "n": "Mining.com.au",
+   "u": "https://mining.com.au/gold-price-third-weekly-loss/"
+  },
+  {
    "n": "TheStreet",
    "u": "https://pro.thestreet.com/stock-market-today/2026-12-24"
   },
@@ -254,19 +258,15 @@
   {
    "n": "FX Leaders",
    "u": "https://www.fxleaders.com/news/2026/12/24/gold-price-forecast-xau-usd-shrugs-off-hot-pce-eyes-3702/"
-  },
-  {
-   "n": "FinanceFeeds",
-   "u": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
   }
  ],
  "dir": {
   "w": {
-   "nl": "Het herstel verliest wat kracht: goud hield $3.663 niet vast en staat dicht bij de steun van $3.626. Het grote beeld blijft bearish, want de rente staat boven 5% en de markt verwacht een verhoging in januari.",
-   "en": "The recovery is losing some strength: gold did not hold $3,663 and is close to support at $3,626. The big picture stays bearish, because yields are above 5% and markets expect a hike in January.",
-   "fr": "La reprise perd un peu de force : l'or n'a pas tenu 3 663 $ et se trouve près du support de 3 626 $. Le tableau général reste baissier, car les taux dépassent 5 % et le marché attend une hausse en janvier.",
-   "de": "Die Erholung verliert etwas Kraft: Gold hielt 3.663 $ nicht und steht nahe der Unterstützung bei 3.626 $. Das große Bild bleibt bearish, denn die Zinsen liegen über 5 % und der Markt erwartet eine Erhöhung im Januar.",
-   "es": "La recuperación pierde algo de fuerza: el oro no mantuvo los 3.663 $ y está cerca del soporte de 3.626 $. El panorama general sigue bajista: los tipos superan el 5 % y el mercado espera una subida en enero."
+   "nl": "Het grote beeld blijft bearish: de rente staat boven 5%, de inflatie is hardnekkig en de markt verwacht een verhoging in januari. Goud herstelde wel van de bodem, maar kwam niet voorbij $3.663. Het staat nu net boven de steun van $3.626.",
+   "en": "The big picture stays bearish: yields are above 5%, inflation is stubborn and markets expect a hike in January. Gold did recover from its low, but did not get past $3,663. It is now just above support at $3,626.",
+   "fr": "Le tableau général reste baissier : les taux dépassent 5 %, l'inflation est tenace et le marché attend une hausse en janvier. L'or s'est repris depuis son plus bas, sans dépasser 3 663 $. Il est juste au-dessus du support de 3 626 $.",
+   "de": "Das große Bild bleibt bearish: Die Zinsen liegen über 5 %, die Inflation ist hartnäckig und der Markt erwartet eine Erhöhung im Januar. Gold erholte sich vom Tief, kam aber nicht über 3.663 $. Es steht jetzt knapp über der Unterstützung bei 3.626 $.",
+   "es": "El panorama general sigue bajista: los tipos superan el 5 %, la inflación es persistente y el mercado espera una subida en enero. El oro se recuperó del mínimo, pero no pasó de 3.663 $. Ahora está justo por encima del soporte de 3.626 $."
   },
   "dn": {
    "nl": "goud onder $3.626 valt. Dan is het herstel waarschijnlijk voorbij en komt $3.598 in beeld.",
@@ -283,11 +283,11 @@
    "es": "el oro supera 3.663 $ y también se mantiene ahí. Después los analistas miran 3.688 $ y 3.702 $."
   },
   "wt": {
-   "nl": "goud tussen $3.626 en $3.663 blijft. Vanavond stopt de handel vroeger en dan zijn bewegingen vaker vals.",
-   "en": "gold stays between $3,626 and $3,663. Trading stops early tonight and moves are then more often false.",
-   "fr": "l'or reste entre 3 626 $ et 3 663 $. Les échanges s'arrêtent plus tôt ce soir et les faux mouvements sont alors plus fréquents.",
-   "de": "Gold zwischen 3.626 $ und 3.663 $ bleibt. Heute Abend endet der Handel früher, und dann sind Bewegungen öfter falsch.",
-   "es": "el oro sigue entre 3.626 $ y 3.663 $. Esta noche el mercado cierra antes y los movimientos falsos son más frecuentes."
+   "nl": "goud tussen $3.626 en $3.663 blijft. Tot maandag is er geen handel, dus er is niets te missen.",
+   "en": "gold stays between $3,626 and $3,663. There is no trading until Monday, so there is nothing to miss.",
+   "fr": "l'or reste entre 3 626 $ et 3 663 $. Pas d'échanges avant lundi, donc rien à manquer.",
+   "de": "Gold zwischen 3.626 $ und 3.663 $ bleibt. Bis Montag wird nicht gehandelt, es gibt also nichts zu verpassen.",
+   "es": "el oro sigue entre 3.626 $ y 3.663 $. No hay mercado hasta el lunes, así que no hay nada que perderse."
   }
  }
 }
