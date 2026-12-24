@@ -1,9 +1,9 @@
 {
  "v": 1,
- "at": "2026-12-23T21:02:27+01:00",
+ "at": "2026-12-24T08:11:28+01:00",
  "bias": "bear",
- "price": 3583,
- "chg": -0.4,
+ "price": 3656,
+ "chg": 0.9,
  "drivers": [
   {
    "k": "fed",
@@ -31,26 +31,26 @@
   },
   {
    "k": "y10",
-   "v": "5.03%",
+   "v": "5.02%",
    "t": "bear",
    "w": {
-    "nl": "De rente zakte niet na de cijfers en blijft boven 5%. Zoveel rente maakt goud minder aantrekkelijk.",
-    "en": "Yields did not fall after the numbers and stay above 5%. That much yield makes gold less attractive.",
-    "fr": "Les taux n'ont pas baissé après les chiffres et restent au-dessus de 5 %. Cela rend l'or moins attrayant.",
-    "de": "Die Zinsen fielen nach den Zahlen nicht und bleiben über 5 %. So viel Zins macht Gold weniger attraktiv.",
-    "es": "Los tipos no bajaron tras los datos y siguen por encima del 5 %. Eso resta atractivo al oro."
+    "nl": "Bleef woensdag gelijk, nog altijd boven 5%. Dat blijft de grootste rem op goud.",
+    "en": "Unchanged on Wednesday, still above 5%. That remains the biggest brake on gold.",
+    "fr": "Inchangé mercredi, toujours au-dessus de 5 %. Cela reste le plus grand frein pour l'or.",
+    "de": "Am Mittwoch unverändert, noch immer über 5 %. Das bleibt die größte Bremse für Gold.",
+    "es": "Sin cambios el miércoles, todavía por encima del 5 %. Sigue siendo el mayor freno para el oro."
    }
   },
   {
    "k": "dxy",
-   "v": "106.4",
+   "v": "106.2",
    "t": "bear",
    "w": {
-    "nl": "Bleef stevig na de cijfers en staat dicht bij de top van 21 maanden. Een sterke dollar maakt goud duurder voor de rest van de wereld.",
-    "en": "Held firm after the numbers and is close to a 21-month high. A strong dollar makes gold more expensive for the rest of the world.",
-    "fr": "Resté solide après les chiffres, proche du sommet de 21 mois. Un dollar fort rend l'or plus cher pour le reste du monde.",
-    "de": "Blieb nach den Zahlen fest und liegt nahe am 21-Monats-Hoch. Ein starker Dollar macht Gold für den Rest der Welt teurer.",
-    "es": "Se mantuvo firme tras los datos, cerca de máximos de 21 meses. Un dólar fuerte encarece el oro para el resto del mundo."
+    "nl": "Zakt vanochtend een beetje, en dat helpt goud. Toch staat de dollar nog dicht bij de top van 21 maanden.",
+    "en": "Slipping a little this morning, which helps gold. Still, the dollar is close to a 21-month high.",
+    "fr": "Recule un peu ce matin, ce qui aide l'or. Le dollar reste pourtant proche du sommet de 21 mois.",
+    "de": "Gibt heute Morgen etwas nach, und das hilft Gold. Der Dollar liegt aber noch nahe am 21-Monats-Hoch.",
+    "es": "Cede un poco esta mañana, y eso ayuda al oro. Aun así, el dólar sigue cerca de máximos de 21 meses."
    }
   },
   {
@@ -80,55 +80,48 @@
  ],
  "news": [
   {
-   "nl": "Goud zakt voor de vierde dag op rij, naar ongeveer $3.583. De bodem van $3.568 hield vandaag wel stand.",
-   "en": "Gold falls for the fourth day in a row, to about $3,583. The $3,568 low did hold today.",
-   "fr": "L'or baisse pour le quatrième jour de suite, à environ 3 583 $. Le plus bas de 3 568 $ a toutefois tenu aujourd'hui.",
-   "de": "Gold fällt den vierten Tag in Folge, auf rund 3.583 $. Das Tief von 3.568 $ hielt heute aber stand.",
-   "es": "El oro baja por cuarto día seguido, hasta unos 3.583 $. El mínimo de 3.568 $ sí aguantó hoy."
+   "nl": "Goud veerde sterk op en staat rond $3.656. Gisteravond draaide het nog om: goud sloot de dag hoger af, op ongeveer $3.625.",
+   "en": "Gold bounced hard and is around $3,656. Last night it still turned around: gold ended the day higher, at about $3,625.",
+   "fr": "L'or a fortement rebondi, vers 3 656 $. Hier soir, il s'est encore retourné : l'or a fini la journée en hausse, à environ 3 625 $.",
+   "de": "Gold erholte sich kräftig und steht bei rund 3.656 $. Gestern Abend drehte es noch: Gold schloss den Tag höher, bei rund 3.625 $.",
+   "es": "El oro rebotó con fuerza y ronda los 3.656 $. Anoche aún se dio la vuelta: cerró el día al alza, en unos 3.625 $."
   },
   {
-   "nl": "Core PCE staat op 3,4% per jaar, het hoogste sinds 2023. Daarom blijft de markt rekenen op een renteverhoging in januari.",
-   "en": "Core PCE is at 3.4% for the year, the highest since 2023. That is why markets keep counting on a rate hike in January.",
-   "fr": "Le Core PCE est à 3,4 % sur un an, au plus haut depuis 2023. Le marché mise donc toujours sur une hausse des taux en janvier.",
-   "de": "Core PCE liegt bei 3,4 % im Jahr, dem höchsten Stand seit 2023. Darum rechnet der Markt weiter mit einer Zinserhöhung im Januar.",
-   "es": "El Core PCE está en 3,4 % anual, el más alto desde 2023. Por eso el mercado sigue contando con una subida de tipos en enero."
-  },
-  {
-   "nl": "Olie zakte meer dan 3%, tot rond $82. Trump sprak over geen snel plan tegen Iran, en de Amerikaanse olievoorraad steeg.",
-   "en": "Oil fell more than 3%, to around $82. Trump spoke of no immediate plan on Iran, and US oil stocks rose.",
-   "fr": "Le pétrole a perdu plus de 3 %, vers 82 $. Trump a dit n'avoir aucun plan immédiat contre l'Iran, et les stocks américains ont augmenté.",
-   "de": "Öl fiel um mehr als 3 % auf rund 82 $. Trump sprach von keinem baldigen Plan gegen Iran, und die US-Ölvorräte stiegen.",
-   "es": "El petróleo cayó más de un 3 %, hasta unos 82 $. Trump habló de ningún plan inmediato sobre Irán y las reservas de EE. UU. subieron."
+   "nl": "Kopers keken vooral naar de zwakke cijfers: minder bestellingen van duurzame goederen en veel minder verkochte huizen. Dat kan het voor de Fed moeilijker maken om te blijven verhogen.",
+   "en": "Buyers looked mostly at the weak numbers: fewer durable goods orders and far fewer homes sold. That can make it harder for the Fed to keep hiking.",
+   "fr": "Les acheteurs ont surtout regardé les chiffres faibles : moins de commandes de biens durables et bien moins de logements vendus. La Fed pourrait avoir plus de mal à continuer ses hausses.",
+   "de": "Käufer schauten vor allem auf die schwachen Zahlen: weniger Aufträge für langlebige Güter und viel weniger verkaufte Häuser. Das kann es der Fed schwerer machen, weiter zu erhöhen.",
+   "es": "Los compradores miraron sobre todo los datos flojos: menos pedidos de bienes duraderos y muchas menos viviendas vendidas. Eso puede complicar que la Fed siga subiendo."
   }
  ],
  "watch": {
-  "nl": "Morgen is het kerstavond. De Amerikaanse beurzen sluiten al om 19:00 en goudfutures om 19:45. Vrijdag is alles dicht. Er staat geen groot cijfer op de kalender, maar met weinig handelaars kan de prijs plots springen.",
-  "en": "Tomorrow is Christmas Eve. US exchanges close at 19:00 and gold futures at 19:45. On Friday everything is shut. There is no big number on the calendar, but with few traders price can jump suddenly.",
-  "fr": "Demain, c'est le réveillon de Noël. Les bourses américaines ferment dès 19:00 et les futures sur l'or à 19:45. Vendredi, tout est fermé. Pas de grand chiffre au calendrier, mais avec peu de traders, le prix peut bondir.",
-  "de": "Morgen ist Heiligabend. Die US-Börsen schließen schon um 19:00 und Gold-Futures um 19:45. Freitag ist alles zu. Es steht keine große Zahl im Kalender, aber bei wenigen Händlern kann der Kurs plötzlich springen.",
-  "es": "Mañana es Nochebuena. Las bolsas de EE. UU. cierran a las 19:00 y los futuros del oro a las 19:45. El viernes todo está cerrado. No hay datos grandes, pero con pocos traders el precio puede saltar."
+  "nl": "Vandaag is het kerstavond. De Amerikaanse beurzen sluiten om 19:00 en goudfutures om 19:45. Vrijdag is alles dicht. Met weinig handelaars kan de prijs plots springen, in beide richtingen.",
+  "en": "Today is Christmas Eve. US exchanges close at 19:00 and gold futures at 19:45. On Friday everything is shut. With few traders price can jump suddenly, in both directions.",
+  "fr": "C'est le réveillon de Noël. Les bourses américaines ferment à 19:00 et les futures sur l'or à 19:45. Vendredi, tout est fermé. Avec peu de traders, le prix peut bondir dans les deux sens.",
+  "de": "Heute ist Heiligabend. Die US-Börsen schließen um 19:00 und Gold-Futures um 19:45. Freitag ist alles zu. Bei wenigen Händlern kann der Kurs plötzlich springen, in beide Richtungen.",
+  "es": "Hoy es Nochebuena. Las bolsas de EE. UU. cierran a las 19:00 y los futuros del oro a las 19:45. El viernes todo está cerrado. Con pocos traders el precio puede saltar en ambas direcciones."
  },
  "lesson": {
-  "nl": "Goedkopere olie en zwakke huizencijfers hielpen goud vandaag niet. Zolang de rente boven 5% blijft, weegt die het zwaarst.",
-  "en": "Cheaper oil and weak housing numbers did not help gold today. As long as yields stay above 5%, they weigh the most.",
-  "fr": "Un pétrole moins cher et un immobilier faible n'ont pas aidé l'or aujourd'hui. Tant que les taux restent au-dessus de 5 %, ce sont eux qui pèsent le plus.",
-  "de": "Billigeres Öl und schwache Hauszahlen halfen Gold heute nicht. Solange die Zinsen über 5 % bleiben, wiegen sie am schwersten.",
-  "es": "Ni el petróleo más barato ni los datos flojos de vivienda ayudaron hoy al oro. Mientras los tipos sigan sobre el 5 %, son lo que más pesa."
+  "nl": "De eerste beweging na nieuws is niet altijd de echte. Gisteren zakte goud na de cijfers, en enkele uren later stond het hoger dan ervoor.",
+  "en": "The first move after news is not always the real one. Yesterday gold fell after the numbers, and a few hours later it was higher than before.",
+  "fr": "Le premier mouvement après une nouvelle n'est pas toujours le bon. Hier, l'or a baissé après les chiffres, puis quelques heures plus tard il était plus haut qu'avant.",
+  "de": "Die erste Bewegung nach News ist nicht immer die echte. Gestern fiel Gold nach den Zahlen, und ein paar Stunden später stand es höher als davor.",
+  "es": "El primer movimiento tras una noticia no siempre es el bueno. Ayer el oro cayó tras los datos y unas horas después estaba más alto que antes."
  },
  "levels": [
   {
-   "p": 3641,
+   "p": 3702,
    "k": "r",
    "w": {
-    "nl": "Bodem van 11 december",
-    "en": "Low of 11 December",
-    "fr": "Plus bas du 11 décembre",
-    "de": "Tief vom 11. Dezember",
-    "es": "Mínimo del 11 de diciembre"
+    "nl": "Weerstand volgens FX Leaders",
+    "en": "Resistance according to FX Leaders",
+    "fr": "Résistance selon FX Leaders",
+    "de": "Widerstand laut FX Leaders",
+    "es": "Resistencia según FX Leaders"
    }
   },
   {
-   "p": 3625,
+   "p": 3688,
    "k": "r",
    "w": {
     "nl": "Weerstand volgens FXEmpire",
@@ -139,47 +132,47 @@
    }
   },
   {
-   "p": 3614,
+   "p": 3661,
    "k": "r",
    "w": {
-    "nl": "Hoogste punt van vandaag",
-    "en": "Today's high",
-    "fr": "Plus haut du jour",
-    "de": "Hoch von heute",
-    "es": "Máximo de hoy"
+    "nl": "Hoogste punt van vannacht",
+    "en": "Overnight high",
+    "fr": "Plus haut de la nuit",
+    "de": "Hoch der Nacht",
+    "es": "Máximo de la noche"
+   }
+  },
+  {
+   "p": 3626,
+   "k": "s",
+   "w": {
+    "nl": "Steun volgens FXEmpire",
+    "en": "Support according to FXEmpire",
+    "fr": "Support selon FXEmpire",
+    "de": "Unterstützung laut FXEmpire",
+    "es": "Soporte según FXEmpire"
+   }
+  },
+  {
+   "p": 3598,
+   "k": "s",
+   "w": {
+    "nl": "Steun volgens FX Leaders",
+    "en": "Support according to FX Leaders",
+    "fr": "Support selon FX Leaders",
+    "de": "Unterstützung laut FX Leaders",
+    "es": "Soporte según FX Leaders"
    }
   },
   {
    "p": 3568,
    "k": "s",
    "w": {
-    "nl": "Bodem van dinsdag en van vandaag",
-    "en": "Low of Tuesday and of today",
-    "fr": "Plus bas de mardi et d'aujourd'hui",
-    "de": "Tief vom Dienstag und von heute",
-    "es": "Mínimo del martes y de hoy"
-   }
-  },
-  {
-   "p": 3527,
-   "k": "s",
-   "w": {
-    "nl": "Grote steun volgens FXEmpire",
-    "en": "Major support according to FXEmpire",
-    "fr": "Support majeur selon FXEmpire",
-    "de": "Starke Unterstützung laut FXEmpire",
-    "es": "Soporte importante según FXEmpire"
-   }
-  },
-  {
-   "p": 3427,
-   "k": "s",
-   "w": {
-    "nl": "Bodem van 25 november",
-    "en": "Low of 25 November",
-    "fr": "Plus bas du 25 novembre",
-    "de": "Tief vom 25. November",
-    "es": "Mínimo del 25 de noviembre"
+    "nl": "Bodem van dinsdag en woensdag",
+    "en": "Low of Tuesday and Wednesday",
+    "fr": "Plus bas de mardi et mercredi",
+    "de": "Tief vom Dienstag und Mittwoch",
+    "es": "Mínimo del martes y el miércoles"
    }
   }
  ],
@@ -242,16 +235,24 @@
  ],
  "src": [
   {
-   "n": "TLDR Daily News (CNBC)",
-   "u": "https://tldrdailynews.com/news/business/markets/gold-slides-to-dollar3583-as-us-inflation-data-fuels-fed-hike-bets-rb4kgvnd4o"
+   "n": "FXEmpire",
+   "u": "https://fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-gold-breaks-trendline-is-3688-49-next-1654915"
   },
   {
-   "n": "Mining.com (Reuters)",
-   "u": "https://www.mining.com/web/gold-price-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data/"
+   "n": "FX Leaders",
+   "u": "https://www.fxleaders.com/news/2026/12/24/gold-price-forecast-xau-usd-shrugs-off-hot-pce-eyes-3702/"
   },
   {
-   "n": "TheStreet",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+   "n": "Guardian Gold (Kitco)",
+   "u": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-24-12-2026/"
+  },
+  {
+   "n": "TokenPost",
+   "u": "https://www.tokenpost.com/news/investing/81717"
+  },
+  {
+   "n": "FXStreet",
+   "u": "https://fxstreet.com/news/india-gold-price-today-gold-rises-according-to-fxstreet-data-202612240435"
   },
   {
    "n": "CNBC",
@@ -262,46 +263,38 @@
    "u": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
   },
   {
-   "n": "Kitco",
-   "u": "https://www.kitco.com/charts/gold"
-  },
-  {
-   "n": "FXEmpire",
-   "u": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685"
-  },
-  {
    "n": "BLS",
    "u": "https://www.bls.gov/news.release/empsit.nr0.htm"
   }
  ],
  "dir": {
   "w": {
-   "nl": "De richting blijft omlaag. De inflatie is hardnekkig, de rente staat boven 5% en de dollar is sterk. Goud verloor vier dagen op rij. De bodem van $3.568 is nu het punt dat telt.",
-   "en": "The direction stays down. Inflation is stubborn, yields are above 5% and the dollar is strong. Gold has lost ground four days in a row. The $3,568 low is now the point that matters.",
-   "fr": "La direction reste à la baisse. L'inflation est tenace, les taux dépassent 5 % et le dollar est fort. L'or recule depuis quatre jours. Le plus bas de 3 568 $ est maintenant le point clé.",
-   "de": "Die Richtung bleibt abwärts. Die Inflation ist hartnäckig, die Zinsen liegen über 5 % und der Dollar ist stark. Gold verlor vier Tage in Folge. Das Tief von 3.568 $ ist jetzt der Punkt, der zählt.",
-   "es": "La dirección sigue siendo bajista. La inflación es persistente, los tipos superan el 5 % y el dólar está fuerte. El oro lleva cuatro días bajando. El mínimo de 3.568 $ es ahora el punto clave."
+   "nl": "Op korte termijn wijst goud nu omhoog: de bodem van $3.568 hield en de prijs brak boven $3.625. Het grote beeld blijft bearish, want de rente staat boven 5% en de markt verwacht nog een verhoging. Dit is een herstel, nog geen ommekeer.",
+   "en": "In the short term gold now points up: the $3,568 low held and price broke above $3,625. The big picture stays bearish, because yields are above 5% and markets expect another hike. This is a recovery, not a turn yet.",
+   "fr": "À court terme, l'or pointe maintenant vers le haut : le plus bas de 3 568 $ a tenu et le prix a cassé 3 625 $. Le tableau général reste baissier, car les taux dépassent 5 % et le marché attend une autre hausse. C'est une reprise, pas encore un retournement.",
+   "de": "Kurzfristig zeigt Gold jetzt nach oben: Das Tief von 3.568 $ hielt und der Kurs brach über 3.625 $. Das große Bild bleibt bearish, denn die Zinsen liegen über 5 % und der Markt erwartet noch eine Erhöhung. Das ist eine Erholung, noch keine Wende.",
+   "es": "A corto plazo el oro apunta ahora hacia arriba: el mínimo de 3.568 $ aguantó y el precio rompió los 3.625 $. El panorama general sigue bajista: los tipos superan el 5 % y el mercado espera otra subida. Es una recuperación, aún no un giro."
   },
   "dn": {
-   "nl": "goud onder $3.568 zakt en daar blijft. De volgende steun ligt dan rond $3.527.",
-   "en": "gold falls below $3,568 and stays there. The next support is then around $3,527.",
-   "fr": "l'or passe sous 3 568 $ et y reste. Le prochain support est alors vers 3 527 $.",
-   "de": "Gold unter 3.568 $ fällt und dort bleibt. Die nächste Unterstützung liegt dann bei rund 3.527 $.",
-   "es": "el oro cae por debajo de 3.568 $ y se queda ahí. El siguiente soporte ronda entonces los 3.527 $."
+   "nl": "goud terug onder $3.626 valt. Dan was de uitbraak waarschijnlijk vals en komt $3.598 in beeld.",
+   "en": "gold falls back below $3,626. Then the breakout was probably false and $3,598 comes into view.",
+   "fr": "l'or retombe sous 3 626 $. La cassure était alors sans doute fausse et 3 598 $ entre en vue.",
+   "de": "Gold wieder unter 3.626 $ fällt. Dann war der Ausbruch wohl falsch und 3.598 $ rückt in den Blick.",
+   "es": "el oro vuelve a caer por debajo de 3.626 $. Entonces la ruptura fue probablemente falsa y entra en juego 3.598 $."
   },
   "up": {
-   "nl": "goud terug boven $3.614 klimt, de top van vandaag, en daarna boven $3.625 blijft. Een rente onder 5% kan daarbij helpen.",
-   "en": "gold climbs back above $3,614, today's high, and then stays above $3,625. Yields under 5% can help with that.",
-   "fr": "l'or repasse au-dessus de 3 614 $, le plus haut du jour, puis reste au-dessus de 3 625 $. Des taux sous 5 % peuvent y aider.",
-   "de": "Gold wieder über 3.614 $ steigt, das Hoch von heute, und danach über 3.625 $ bleibt. Zinsen unter 5 % können dabei helfen.",
-   "es": "el oro vuelve a superar 3.614 $, el máximo de hoy, y luego se mantiene sobre 3.625 $. Unos tipos por debajo del 5 % pueden ayudar."
+   "nl": "goud boven $3.661 breekt en daar blijft. Daarna kijken analisten naar $3.688 en $3.702. Een zwakkere dollar kan helpen.",
+   "en": "gold breaks above $3,661 and stays there. After that analysts look at $3,688 and $3,702. A weaker dollar can help.",
+   "fr": "l'or casse 3 661 $ et y reste. Les analystes regardent ensuite 3 688 $ et 3 702 $. Un dollar plus faible peut aider.",
+   "de": "Gold über 3.661 $ bricht und dort bleibt. Danach schauen Analysten auf 3.688 $ und 3.702 $. Ein schwächerer Dollar kann helfen.",
+   "es": "el oro rompe los 3.661 $ y se mantiene ahí. Después los analistas miran 3.688 $ y 3.702 $. Un dólar más débil puede ayudar."
   },
   "wt": {
-   "nl": "goud tussen $3.568 en $3.614 heen en weer gaat. Rond Kerstmis zijn er weinig handelaars en zijn bewegingen vaker vals.",
-   "en": "gold moves back and forth between $3,568 and $3,614. Around Christmas few traders are active and moves are more often false.",
-   "fr": "l'or oscille entre 3 568 $ et 3 614 $. Autour de Noël, il y a peu de traders et les faux mouvements sont plus fréquents.",
-   "de": "Gold zwischen 3.568 $ und 3.614 $ hin und her läuft. Rund um Weihnachten handeln wenige und Bewegungen sind öfter falsch.",
-   "es": "el oro oscila entre 3.568 $ y 3.614 $. En Navidad hay pocos traders y los movimientos falsos son más frecuentes."
+   "nl": "goud tussen $3.626 en $3.661 blijft hangen, en zeker als de handel vanavond stilvalt voor Kerstmis.",
+   "en": "gold stays stuck between $3,626 and $3,661, and certainly once trading goes quiet tonight for Christmas.",
+   "fr": "l'or reste bloqué entre 3 626 $ et 3 661 $, et surtout quand les échanges se calment ce soir pour Noël.",
+   "de": "Gold zwischen 3.626 $ und 3.661 $ feststeckt, und vor allem wenn der Handel heute Abend vor Weihnachten einschläft.",
+   "es": "el oro sigue atascado entre 3.626 $ y 3.661 $, y sobre todo cuando el mercado se apague esta noche por Navidad."
   }
  }
 }
