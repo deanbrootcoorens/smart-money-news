@@ -1,20 +1,20 @@
 {
  "v": 1,
- "at": "2026-12-28T21:01:45+01:00",
+ "at": "2026-12-29T20:32:10+01:00",
  "bias": "bear",
- "price": 3587,
- "chg": -1.4,
+ "price": 3565,
+ "chg": -0.8,
  "drivers": [
   {
    "k": "fed",
    "v": "4–4.25%",
    "t": "bear",
    "w": {
-    "nl": "Verhoogd op 9 december. De markt ziet ongeveer 85% kans op nog een verhoging in januari. De cijfers van vandaag veranderden daar niets aan.",
-    "en": "Raised on 9 December. Markets see about an 85% chance of another hike in January. Today's numbers did not change that.",
-    "fr": "Relevé le 9 décembre. Le marché voit environ 85 % de chances d'une hausse en janvier. Les chiffres du jour n'y ont rien changé.",
-    "de": "Am 9. Dezember erhöht. Der Markt sieht rund 85 % Chance auf eine weitere Erhöhung im Januar. Die Zahlen von heute änderten daran nichts.",
-    "es": "Subió el 9 de diciembre. El mercado ve un 85 % de probabilidad de otra subida en enero. Los datos de hoy no cambiaron nada."
+    "nl": "Verhoogd op 9 december. De markt ziet ongeveer 83% kans op nog een verhoging in januari. Morgen om 20:00 komen de notulen.",
+    "en": "Raised on 9 December. Markets see about an 83% chance of another hike in January. The minutes come tomorrow at 20:00.",
+    "fr": "Relevé le 9 décembre. Le marché voit environ 83 % de chances d'une nouvelle hausse en janvier. Le compte rendu sort demain à 20:00.",
+    "de": "Am 9. Dezember erhöht. Der Markt sieht rund 83 % Chance auf eine weitere Erhöhung im Januar. Das Protokoll kommt morgen um 20:00.",
+    "es": "Subió el 9 de diciembre. El mercado ve un 83 % de probabilidad de otra subida en enero. Las actas salen mañana a las 20:00."
    }
   },
   {
@@ -31,26 +31,26 @@
   },
   {
    "k": "y10",
-   "v": "5.03%",
+   "v": "5.06%",
    "t": "bear",
    "w": {
-    "nl": "Blijft boven 5%. Twee veilingen van staatsobligaties trokken vandaag minder kopers dan normaal.",
-    "en": "Stays above 5%. Two government bond auctions drew fewer buyers than usual today.",
-    "fr": "Reste au-dessus de 5 %. Deux ventes d'obligations d'État ont attiré moins d'acheteurs que d'habitude aujourd'hui.",
-    "de": "Bleibt über 5 %. Zwei Auktionen von Staatsanleihen zogen heute weniger Käufer an als üblich.",
-    "es": "Sigue por encima del 5 %. Dos subastas de bonos del Estado atrajeron hoy menos compradores de lo normal."
+    "nl": "Raakte vandaag 5,10%, het hoogste sinds 4 december. Ook de derde veiling van staatsobligaties trok weinig kopers.",
+    "en": "Touched 5.10% today, the highest since 4 December. The third government bond auction also drew few buyers.",
+    "fr": "A touché 5,10 % aujourd'hui, le plus haut depuis le 4 décembre. La troisième vente d'obligations d'État a aussi attiré peu d'acheteurs.",
+    "de": "Erreichte heute 5,10 %, den höchsten Stand seit dem 4. Dezember. Auch die dritte Auktion von Staatsanleihen zog wenig Käufer an.",
+    "es": "Tocó hoy el 5,10 %, el nivel más alto desde el 4 de diciembre. La tercera subasta de bonos del Estado también atrajo pocos compradores."
    }
   },
   {
    "k": "dxy",
-   "v": "106.5",
+   "v": "106.7",
    "t": "bear",
    "w": {
-    "nl": "Stijgt vandaag, want beleggers zoeken veiligheid in de dollar na de aanval op Cuba. Dat maakt goud duurder voor de rest van de wereld.",
-    "en": "Rising today, because investors seek safety in the dollar after the strike on Cuba. That makes gold more expensive for the rest of the world.",
-    "fr": "Monte aujourd'hui, car les investisseurs cherchent refuge dans le dollar après la frappe sur Cuba. Cela rend l'or plus cher pour le reste du monde.",
-    "de": "Steigt heute, weil Anleger nach dem Angriff auf Kuba Sicherheit im Dollar suchen. Das macht Gold für den Rest der Welt teurer.",
-    "es": "Sube hoy, porque los inversores buscan refugio en el dólar tras el ataque a Cuba. Eso encarece el oro para el resto del mundo."
+    "nl": "Het hoogste punt sinds maart 2025. Een sterke dollar maakt goud duurder voor de rest van de wereld.",
+    "en": "The highest since March 2025. A strong dollar makes gold more expensive for the rest of the world.",
+    "fr": "Au plus haut depuis mars 2025. Un dollar fort rend l'or plus cher pour le reste du monde.",
+    "de": "Der höchste Stand seit März 2025. Ein starker Dollar macht Gold für den Rest der Welt teurer.",
+    "es": "El nivel más alto desde marzo de 2025. Un dólar fuerte encarece el oro para el resto del mundo."
    }
   },
   {
@@ -80,44 +80,55 @@
  ],
  "news": [
   {
-   "nl": "Goud blijft laag en stond om 19:40 op $3.587, 1,4% lager. Ook in de Amerikaanse sessie kwam er geen echt herstel.",
-   "en": "Gold stays low and was at $3,587 at 19:40, down 1.4%. The US session brought no real recovery either.",
-   "fr": "L'or reste bas : 3 587 $ à 19:40, en baisse de 1,4 %. La séance américaine n'a pas apporté de vrai rebond.",
-   "de": "Gold bleibt tief und stand um 19:40 bei 3.587 $, 1,4 % tiefer. Auch die US-Sitzung brachte keine echte Erholung.",
-   "es": "El oro sigue bajo: a las 19:40 estaba en 3.587 $, un 1,4 % menos. La sesión de EE. UU. tampoco trajo una recuperación real."
+   "nl": "Goud zakte naar het laagste punt sinds 27 november. Rond 18:55 stond het op $3.565, na een top van $3.625 eerder vandaag.",
+   "en": "Gold fell to its lowest since 27 November. Around 18:55 it was at $3,565, after a high of $3,625 earlier today.",
+   "fr": "L'or est tombé au plus bas depuis le 27 novembre. Vers 18:55 il était à 3 565 $, après un sommet de 3 625 $ plus tôt dans la journée.",
+   "de": "Gold fiel auf den tiefsten Stand seit dem 27. November. Gegen 18:55 stand es bei 3.565 $, nach einem Hoch von 3.625 $ früher am Tag.",
+   "es": "El oro cayó a su nivel más bajo desde el 27 de noviembre. Hacia las 18:55 estaba en 3.565 $, tras un máximo de 3.625 $ antes en el día."
   },
   {
-   "nl": "Cuba verbreekt de diplomatieke banden met Amerika na de aanval, maar zegt dat het Amerika niet zal aanvallen. Dat houdt de spanning voorlopig beperkt.",
-   "en": "Cuba is cutting diplomatic ties with the US after the strike, but says it will not attack the US. That keeps tension limited for now.",
-   "fr": "Cuba rompt ses relations diplomatiques avec les États-Unis après la frappe, mais dit qu'elle ne les attaquera pas. La tension reste donc limitée pour l'instant.",
-   "de": "Kuba bricht nach dem Angriff die diplomatischen Beziehungen zu den USA ab, sagt aber, es werde die USA nicht angreifen. Das begrenzt die Spannung vorerst.",
-   "es": "Cuba rompe relaciones diplomáticas con EE. UU. tras el ataque, pero dice que no atacará a EE. UU. Eso limita la tensión por ahora."
+   "nl": "De dollar klom naar het hoogste punt sinds maart 2025 en de rente bleef boven 5%. Dat duwde goud omlaag.",
+   "en": "The dollar climbed to its highest since March 2025 and yields stayed above 5%. That pushed gold down.",
+   "fr": "Le dollar a atteint son plus haut depuis mars 2025 et les taux sont restés au-dessus de 5 %. Cela a poussé l'or vers le bas.",
+   "de": "Der Dollar stieg auf den höchsten Stand seit März 2025 und die Zinsen blieben über 5 %. Das drückte Gold nach unten.",
+   "es": "El dólar subió a su nivel más alto desde marzo de 2025 y los tipos siguieron por encima del 5 %. Eso empujó el oro a la baja."
   },
   {
-   "nl": "Olie zakte bijna 2%, tot rond $79,50. De dollar steeg, en dat drukte op goud.",
-   "en": "Oil fell almost 2%, to around $79.50. The dollar rose, and that weighed on gold.",
-   "fr": "Le pétrole a perdu près de 2 %, vers 79,50 $. Le dollar a monté, ce qui a pesé sur l'or.",
-   "de": "Öl fiel um fast 2 % auf rund 79,50 $. Der Dollar stieg, und das drückte auf Gold.",
-   "es": "El petróleo cayó casi un 2 %, hasta unos 79,50 $. El dólar subió y eso pesó sobre el oro."
+   "nl": "De huizenprijzen in Amerika stegen 2,4% in een jaar, precies zoals verwacht. Dat gaf goud geen nieuwe richting.",
+   "en": "US home prices rose 2.4% in a year, exactly as expected. That gave gold no new direction.",
+   "fr": "Les prix immobiliers américains ont augmenté de 2,4 % en un an, comme prévu. Cela n'a pas donné de nouvelle direction à l'or.",
+   "de": "Die US-Hauspreise stiegen in einem Jahr um 2,4 %, genau wie erwartet. Das gab Gold keine neue Richtung.",
+   "es": "Los precios de la vivienda en EE. UU. subieron un 2,4 % en un año, justo lo esperado. Eso no dio al oro una nueva dirección."
   }
  ],
  "watch": {
-  "nl": "Morgen is een rustige dag, met enkel Amerikaanse huizenprijzen om 15:00. Nieuws over Cuba kan de prijs wel laten springen. Woensdag om 20:00 komen de notulen van de Fed.",
-  "en": "Tomorrow is a quiet day, with only US home prices at 15:00. News about Cuba can still make price jump. The Fed minutes come on Wednesday at 20:00.",
-  "fr": "Demain est une journée calme, avec seulement les prix immobiliers américains à 15:00. Une nouvelle sur Cuba peut quand même faire bondir le prix. Le compte rendu de la Fed sort mercredi à 20:00.",
-  "de": "Morgen ist ein ruhiger Tag, nur mit US-Hauspreisen um 15:00. News zu Kuba können den Kurs trotzdem springen lassen. Das Fed-Protokoll kommt am Mittwoch um 20:00.",
-  "es": "Mañana es un día tranquilo, solo con los precios de la vivienda de EE. UU. a las 15:00. Una noticia sobre Cuba aún puede hacer saltar el precio. Las actas de la Fed salen el miércoles a las 20:00."
+  "nl": "Morgen om 20:00 komen de notulen van de Fed. Klinken die streng over inflatie, dan kan goud verder zakken. Klinken ze voorzichtig, dan kan goud herstellen.",
+  "en": "The Fed minutes come tomorrow at 20:00. If they sound tough on inflation, gold can fall further. If they sound careful, gold can recover.",
+  "fr": "Le compte rendu de la Fed sort demain à 20:00. S'il est ferme sur l'inflation, l'or peut encore baisser. S'il est prudent, l'or peut rebondir.",
+  "de": "Morgen um 20:00 kommt das Fed-Protokoll. Klingt es streng bei der Inflation, kann Gold weiter fallen. Klingt es vorsichtig, kann Gold sich erholen.",
+  "es": "Las actas de la Fed salen mañana a las 20:00. Si suenan duras con la inflación, el oro puede caer más. Si suenan prudentes, puede recuperarse."
  },
  "lesson": {
-  "nl": "Goud is niet altijd de veilige haven. Is de rente hoog en de dollar sterk, dan vluchten beleggers bij spanning vaak eerst naar de dollar.",
-  "en": "Gold is not always the safe haven. When yields are high and the dollar is strong, investors under stress often run to the dollar first.",
-  "fr": "L'or n'est pas toujours la valeur refuge. Quand les taux sont élevés et le dollar fort, les investisseurs se tournent souvent d'abord vers le dollar.",
-  "de": "Gold ist nicht immer der sichere Hafen. Sind die Zinsen hoch und der Dollar stark, fliehen Anleger bei Spannungen oft zuerst in den Dollar.",
-  "es": "El oro no siempre es el refugio. Con tipos altos y un dólar fuerte, los inversores suelen huir primero hacia el dólar."
+  "nl": "Een stijging in de ochtend zegt nog niet veel. Goud stond vandaag eerst hoger, maar de dollar en de rente bepaalden de dag.",
+  "en": "A rise in the morning does not say much yet. Gold was higher at first today, but the dollar and yields decided the day.",
+  "fr": "Une hausse le matin ne dit pas encore grand-chose. L'or montait d'abord aujourd'hui, mais le dollar et les taux ont décidé de la journée.",
+  "de": "Ein Anstieg am Morgen sagt noch nicht viel. Gold stand heute zuerst höher, aber Dollar und Zinsen entschieden den Tag.",
+  "es": "Una subida por la mañana aún no dice mucho. El oro subía al principio hoy, pero el dólar y los tipos decidieron el día."
  },
  "levels": [
   {
    "p": 3644,
+   "k": "r",
+   "w": {
+    "nl": "Hoogste punt van maandag",
+    "en": "Monday's high",
+    "fr": "Plus haut de lundi",
+    "de": "Hoch von Montag",
+    "es": "Máximo del lunes"
+   }
+  },
+  {
+   "p": 3625,
    "k": "r",
    "w": {
     "nl": "Hoogste punt van vandaag",
@@ -128,47 +139,36 @@
    }
   },
   {
-   "p": 3626,
-   "k": "r",
-   "w": {
-    "nl": "Oude steun, vandaag gebroken",
-    "en": "Old support, broken today",
-    "fr": "Ancien support, cassé aujourd'hui",
-    "de": "Alte Unterstützung, heute gebrochen",
-    "es": "Antiguo soporte, roto hoy"
-   }
-  },
-  {
-   "p": 3619,
-   "k": "r",
-   "w": {
-    "nl": "Top van het herstel vanochtend",
-    "en": "Top of this morning's recovery",
-    "fr": "Sommet du rebond de ce matin",
-    "de": "Hoch der Erholung heute Morgen",
-    "es": "Techo del rebote de esta mañana"
-   }
-  },
-  {
    "p": 3582,
-   "k": "s",
+   "k": "r",
    "w": {
-    "nl": "Laagste punt van vandaag",
-    "en": "Today's low",
-    "fr": "Plus bas du jour",
-    "de": "Tief von heute",
-    "es": "Mínimo de hoy"
+    "nl": "Bodem van maandag, vandaag gebroken",
+    "en": "Monday's low, broken today",
+    "fr": "Plus bas de lundi, cassé aujourd'hui",
+    "de": "Tief von Montag, heute gebrochen",
+    "es": "Mínimo del lunes, roto hoy"
    }
   },
   {
-   "p": 3568,
+   "p": 3555,
    "k": "s",
    "w": {
-    "nl": "Bodem van vorige week",
-    "en": "Last week's low",
-    "fr": "Plus bas de la semaine dernière",
-    "de": "Tief der letzten Woche",
-    "es": "Mínimo de la semana pasada"
+    "nl": "Laagste prijs van vandaag in de bronnen",
+    "en": "Today's lowest price in the sources",
+    "fr": "Prix le plus bas du jour dans les sources",
+    "de": "Tiefster Kurs heute in den Quellen",
+    "es": "Precio más bajo de hoy en las fuentes"
+   }
+  },
+  {
+   "p": 3540,
+   "k": "s",
+   "w": {
+    "nl": "Steun volgens FXStreet",
+    "en": "Support according to FXStreet",
+    "fr": "Support selon FXStreet",
+    "de": "Unterstützung laut FXStreet",
+    "es": "Soporte según FXStreet"
    }
   },
   {
@@ -185,20 +185,6 @@
  ],
  "cal": [
   {
-   "at": "2026-12-28T14:30:00+01:00",
-   "i": "l",
-   "n": {
-    "nl": "Handelsbalans goederen VS",
-    "en": "US goods trade balance",
-    "fr": "Balance commerciale des biens US",
-    "de": "US-Handelsbilanz Güter",
-    "es": "Balanza comercial de bienes EE. UU."
-   },
-   "fc": "-147.2B",
-   "pv": "-149.7B",
-   "ac": "-162.7B"
-  },
-  {
    "at": "2026-12-29T15:00:00+01:00",
    "i": "l",
    "n": {
@@ -208,8 +194,9 @@
     "de": "US-Hauspreise (Case-Shiller)",
     "es": "Precios de la vivienda EE. UU. (Case-Shiller)"
    },
-   "fc": "",
-   "pv": ""
+   "fc": "2.4%",
+   "pv": "2.6%",
+   "ac": "2.4%"
   },
   {
    "at": "2026-12-30T20:00:00+01:00",
@@ -253,66 +240,62 @@
  ],
  "src": [
   {
-   "n": "FinScans",
-   "u": "https://finscans.com/news/2026/12/28/gold-slips-to-3590-as-fed-hike-odds-hit-85-amid-us-cuba"
-  },
-  {
-   "n": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
-  },
-  {
-   "n": "France 24",
-   "u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
-  },
-  {
-   "n": "RTTNews",
-   "u": "https://rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx"
-  },
-  {
-   "n": "FXEmpire",
-   "u": "https://www.fxempire.com/commodities/gold/history"
+   "n": "FXStreet (TalkMarkets)",
+   "u": "https://talkmarkets.com/article/gold-slides-to-one-month-low-as-hawkish-fed-outlook-weighs"
   },
   {
    "n": "TheStreet",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-29"
   },
   {
    "n": "Kitco",
-   "u": "https://kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following"
+   "u": "https://www.kitco.com/price/precious-metals"
   },
   {
-   "n": "Federal Reserve",
-   "u": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+   "n": "Business Upturn",
+   "u": "https://businessupturn.com/usa/money/us-markets/gold-price-drops-below-3-560-as-stronger-dollar-and-fed-rate-expectations-pressure-bullion/"
+  },
+  {
+   "n": "Global Eye 24",
+   "u": "https://globaleye24.com/news/weak-7-year-treasury-auction-closes-2026-7414"
+  },
+  {
+   "n": "RTTNews",
+   "u": "https://www.rttnews.com/3725924/seven-year-note-auction-attracts-below-average-demand.aspx"
+  },
+  {
+   "n": "Helious",
+   "u": "https://helious.io/news/rel-ev-23e4570b5cb6c3dc/s-p-case-shiller-home-price-indices-yoy-2-4"
   }
  ],
  "dir": {
   "w": {
-   "nl": "De richting blijft omlaag. Goud verloor $3.626 en $3.600 op één dag, en zelfs spanning rond Cuba bracht geen kopers. De sterke dollar en de verwachte renteverhoging in januari wegen het zwaarst.",
-   "en": "The direction stays down. Gold lost $3,626 and $3,600 in one day, and even tension around Cuba brought no buyers. The strong dollar and the expected January hike weigh the most.",
-   "fr": "La direction reste à la baisse. L'or a perdu 3 626 $ et 3 600 $ en un jour, et même la tension autour de Cuba n'a pas attiré d'acheteurs. Le dollar fort et la hausse attendue en janvier pèsent le plus.",
-   "de": "Die Richtung bleibt abwärts. Gold verlor an einem Tag 3.626 $ und 3.600 $, und selbst die Spannung um Kuba brachte keine Käufer. Der starke Dollar und die erwartete Erhöhung im Januar wiegen am schwersten.",
-   "es": "La dirección sigue siendo bajista. El oro perdió 3.626 $ y 3.600 $ en un día, y ni la tensión con Cuba atrajo compradores. El dólar fuerte y la subida esperada en enero son lo que más pesa."
+   "nl": "De richting blijft omlaag. Goud brak de bodem van gisteren en die van vorige week. De dollar en de rente staan hoog, en de markt rekent op nog een renteverhoging in januari.",
+   "en": "The direction stays down. Gold broke yesterday's low and last week's low. The dollar and yields are high, and markets expect another hike in January.",
+   "fr": "La direction reste à la baisse. L'or a cassé le plus bas d'hier et celui de la semaine dernière. Le dollar et les taux sont élevés, et le marché s'attend à une nouvelle hausse en janvier.",
+   "de": "Die Richtung bleibt abwärts. Gold brach das Tief von gestern und das der letzten Woche. Dollar und Zinsen stehen hoch, und der Markt rechnet mit einer weiteren Erhöhung im Januar.",
+   "es": "La dirección sigue siendo bajista. El oro rompió el mínimo de ayer y el de la semana pasada. El dólar y los tipos están altos, y el mercado espera otra subida en enero."
   },
   "dn": {
-   "nl": "goud onder $3.582 zakt. Dan komt de bodem van vorige week in beeld, $3.568, en daarna $3.527.",
-   "en": "gold falls below $3,582. Then last week's low of $3,568 comes into view, and after that $3,527.",
-   "fr": "l'or passe sous 3 582 $. Le plus bas de la semaine dernière, 3 568 $, entre alors en vue, puis 3 527 $.",
-   "de": "Gold unter 3.582 $ fällt. Dann rückt das Tief der letzten Woche in den Blick, 3.568 $, und danach 3.527 $.",
-   "es": "el oro cae por debajo de 3.582 $. Entonces entra en juego el mínimo de la semana pasada, 3.568 $, y después 3.527 $."
+   "nl": "goud onder $3.555 zakt. Dan komt $3.540 in beeld, en daarna $3.527.",
+   "en": "gold falls below $3,555. Then $3,540 comes into view, and after that $3,527.",
+   "fr": "l'or passe sous 3 555 $. Alors 3 540 $ entre en vue, puis 3 527 $.",
+   "de": "Gold unter 3.555 $ fällt. Dann rückt 3.540 $ in den Blick, und danach 3.527 $.",
+   "es": "el oro cae por debajo de 3.555 $. Entonces entra en juego 3.540 $, y después 3.527 $."
   },
   "up": {
-   "nl": "goud terug boven $3.619 klimt en daarna boven $3.626 blijft.",
-   "en": "gold climbs back above $3,619 and then stays above $3,626.",
-   "fr": "l'or repasse au-dessus de 3 619 $ puis reste au-dessus de 3 626 $.",
-   "de": "Gold wieder über 3.619 $ steigt und danach über 3.626 $ bleibt.",
-   "es": "el oro vuelve a superar 3.619 $ y luego se mantiene sobre 3.626 $."
+   "nl": "goud terug boven $3.582 klimt en daarna boven $3.625 blijft.",
+   "en": "gold climbs back above $3,582 and then stays above $3,625.",
+   "fr": "l'or repasse au-dessus de 3 582 $ puis reste au-dessus de 3 625 $.",
+   "de": "Gold wieder über 3.582 $ steigt und danach über 3.625 $ bleibt.",
+   "es": "el oro vuelve a superar 3.582 $ y luego se mantiene sobre 3.625 $."
   },
   "wt": {
-   "nl": "goud tussen $3.582 en $3.619 blijft. Met weinig handelaars zijn bewegingen vaker vals.",
-   "en": "gold stays between $3,582 and $3,619. With few traders, moves are more often false.",
-   "fr": "l'or reste entre 3 582 $ et 3 619 $. Avec peu de traders, les faux mouvements sont plus fréquents.",
-   "de": "Gold zwischen 3.582 $ und 3.619 $ bleibt. Bei wenigen Händlern sind Bewegungen öfter falsch.",
-   "es": "el oro sigue entre 3.582 $ y 3.619 $. Con pocos traders, los movimientos falsos son más frecuentes."
+   "nl": "goud tussen $3.555 en $3.582 blijft, of vlak voor de notulen van morgen om 20:00.",
+   "en": "gold stays between $3,555 and $3,582, or just before tomorrow's minutes at 20:00.",
+   "fr": "l'or reste entre 3 555 $ et 3 582 $, ou juste avant le compte rendu de demain à 20:00.",
+   "de": "Gold zwischen 3.555 $ und 3.582 $ bleibt, oder kurz vor dem Protokoll morgen um 20:00.",
+   "es": "el oro sigue entre 3.555 $ y 3.582 $, o justo antes de las actas de mañana a las 20:00."
   }
  }
 }
