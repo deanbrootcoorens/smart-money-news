@@ -1,9 +1,9 @@
 {
  "v": 1,
- "at": "2026-12-29T20:32:10+01:00",
+ "at": "2026-12-29T20:34:16+01:00",
  "bias": "bear",
- "price": 3565,
- "chg": -0.8,
+ "price": 3551,
+ "chg": -1.2,
  "drivers": [
   {
    "k": "fed",
@@ -80,11 +80,11 @@
  ],
  "news": [
   {
-   "nl": "Goud zakte naar het laagste punt sinds 27 november. Rond 18:55 stond het op $3.565, na een top van $3.625 eerder vandaag.",
-   "en": "Gold fell to its lowest since 27 November. Around 18:55 it was at $3,565, after a high of $3,625 earlier today.",
-   "fr": "L'or est tombé au plus bas depuis le 27 novembre. Vers 18:55 il était à 3 565 $, après un sommet de 3 625 $ plus tôt dans la journée.",
-   "de": "Gold fiel auf den tiefsten Stand seit dem 27. November. Gegen 18:55 stand es bei 3.565 $, nach einem Hoch von 3.625 $ früher am Tag.",
-   "es": "El oro cayó a su nivel más bajo desde el 27 de noviembre. Hacia las 18:55 estaba en 3.565 $, tras un máximo de 3.625 $ antes en el día."
+   "nl": "Goud zakte naar het laagste punt sinds 27 november. Rond 19:17 stond het op $3.551, na een top van $3.625 eerder vandaag.",
+   "en": "Gold fell to its lowest since 27 November. Around 19:17 it was at $3,551, after a high of $3,625 earlier today.",
+   "fr": "L'or est tombé au plus bas depuis le 27 novembre. Vers 19:17 il était à 3 551 $, après un sommet de 3 625 $ plus tôt dans la journée.",
+   "de": "Gold fiel auf den tiefsten Stand seit dem 27. November. Gegen 19:17 stand es bei 3.551 $, nach einem Hoch von 3.625 $ früher am Tag.",
+   "es": "El oro cayó a su nivel más bajo desde el 27 de noviembre. Hacia las 19:17 estaba en 3.551 $, tras un máximo de 3.625 $ antes en el día."
   },
   {
    "nl": "De dollar klom naar het hoogste punt sinds maart 2025 en de rente bleef boven 5%. Dat duwde goud omlaag.",
@@ -150,7 +150,7 @@
    }
   },
   {
-   "p": 3555,
+   "p": 3548,
    "k": "s",
    "w": {
     "nl": "Laagste prijs van vandaag in de bronnen",
@@ -252,10 +252,6 @@
    "u": "https://www.kitco.com/price/precious-metals"
   },
   {
-   "n": "Business Upturn",
-   "u": "https://businessupturn.com/usa/money/us-markets/gold-price-drops-below-3-560-as-stronger-dollar-and-fed-rate-expectations-pressure-bullion/"
-  },
-  {
    "n": "Global Eye 24",
    "u": "https://globaleye24.com/news/weak-7-year-treasury-auction-closes-2026-7414"
   },
@@ -266,6 +262,10 @@
   {
    "n": "Helious",
    "u": "https://helious.io/news/rel-ev-23e4570b5cb6c3dc/s-p-case-shiller-home-price-indices-yoy-2-4"
+  },
+  {
+   "n": "GoldPriceToday",
+   "u": "https://goldpricetoday.info/gold-closing-price/"
   }
  ],
  "dir": {
@@ -277,11 +277,11 @@
    "es": "La dirección sigue siendo bajista. El oro rompió el mínimo de ayer y el de la semana pasada. El dólar y los tipos están altos, y el mercado espera otra subida en enero."
   },
   "dn": {
-   "nl": "goud onder $3.555 zakt. Dan komt $3.540 in beeld, en daarna $3.527.",
-   "en": "gold falls below $3,555. Then $3,540 comes into view, and after that $3,527.",
-   "fr": "l'or passe sous 3 555 $. Alors 3 540 $ entre en vue, puis 3 527 $.",
-   "de": "Gold unter 3.555 $ fällt. Dann rückt 3.540 $ in den Blick, und danach 3.527 $.",
-   "es": "el oro cae por debajo de 3.555 $. Entonces entra en juego 3.540 $, y después 3.527 $."
+   "nl": "goud onder $3.548 zakt. Dan komt $3.540 in beeld, en daarna $3.527.",
+   "en": "gold falls below $3,548. Then $3,540 comes into view, and after that $3,527.",
+   "fr": "l'or passe sous 3 548 $. Alors 3 540 $ entre en vue, puis 3 527 $.",
+   "de": "Gold unter 3.548 $ fällt. Dann rückt 3.540 $ in den Blick, und danach 3.527 $.",
+   "es": "el oro cae por debajo de 3.548 $. Entonces entra en juego 3.540 $, y después 3.527 $."
   },
   "up": {
    "nl": "goud terug boven $3.582 klimt en daarna boven $3.625 blijft.",
@@ -291,11 +291,11 @@
    "es": "el oro vuelve a superar 3.582 $ y luego se mantiene sobre 3.625 $."
   },
   "wt": {
-   "nl": "goud tussen $3.555 en $3.582 blijft, of vlak voor de notulen van morgen om 20:00.",
-   "en": "gold stays between $3,555 and $3,582, or just before tomorrow's minutes at 20:00.",
-   "fr": "l'or reste entre 3 555 $ et 3 582 $, ou juste avant le compte rendu de demain à 20:00.",
-   "de": "Gold zwischen 3.555 $ und 3.582 $ bleibt, oder kurz vor dem Protokoll morgen um 20:00.",
-   "es": "el oro sigue entre 3.555 $ y 3.582 $, o justo antes de las actas de mañana a las 20:00."
+   "nl": "goud tussen $3.548 en $3.582 blijft, of vlak voor de notulen van morgen om 20:00.",
+   "en": "gold stays between $3,548 and $3,582, or just before tomorrow's minutes at 20:00.",
+   "fr": "l'or reste entre 3 548 $ et 3 582 $, ou juste avant le compte rendu de demain à 20:00.",
+   "de": "Gold zwischen 3.548 $ und 3.582 $ bleibt, oder kurz vor dem Protokoll morgen um 20:00.",
+   "es": "el oro sigue entre 3.548 $ y 3.582 $, o justo antes de las actas de mañana a las 20:00."
   }
  }
 }
