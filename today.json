@@ -1,9 +1,9 @@
 {
  "v": 1,
- "at": "2026-12-31T15:11:28+01:00",
+ "at": "2026-12-31T17:01:59+01:00",
  "bias": "bear",
- "price": 3556,
- "chg": 0.9,
+ "price": 3573,
+ "chg": 1.4,
  "drivers": [
   {
    "k": "fed",
@@ -31,7 +31,7 @@
   },
   {
    "k": "y10",
-   "v": "5.14%",
+   "v": "5.17%",
    "t": "bear",
    "w": {
     "nl": "Springt omhoog door de duurdere olie. Het wordt waarschijnlijk het eerste jaareinde boven 5% sinds 2001. Dat maakt goud minder aantrekkelijk.",
@@ -80,25 +80,25 @@
  ],
  "news": [
   {
-   "nl": "Er waren 188.000 nieuwe werkloosheidsaanvragen in Amerika. Verwacht was 190.000, en vorige week waren het er 182.000. De banenmarkt blijft dus sterk.",
-   "en": "There were 188,000 new US jobless claims. 190,000 were expected, and last week there were 182,000. So the job market stays strong.",
-   "fr": "Il y a eu 188 000 nouvelles demandes d'allocations chômage aux États-Unis. On en attendait 190 000, contre 182 000 la semaine dernière. Le marché du travail reste donc solide.",
-   "de": "Es gab 188.000 neue Erstanträge auf Arbeitslosenhilfe in den USA. Erwartet waren 190.000, in der Vorwoche waren es 182.000. Der Arbeitsmarkt bleibt also stark.",
-   "es": "Hubo 188.000 nuevas solicitudes de desempleo en EE. UU. Se esperaban 190.000, y la semana pasada fueron 182.000. El mercado laboral sigue fuerte."
+   "nl": "Goud klimt weer. Rond 15:55 stond het op $3.573, 1,4% hoger dan gisteren. Het haalde bijna zijn top van vannacht terug.",
+   "en": "Gold is climbing again. Around 15:55 it was at $3,573, up 1.4% from yesterday. It almost got back to last night's high.",
+   "fr": "L'or remonte. Vers 15:55 il était à 3 573 $, en hausse de 1,4 % par rapport à hier. Il est presque revenu à son sommet de cette nuit.",
+   "de": "Gold steigt wieder. Gegen 15:55 stand es bei 3.573 $, 1,4 % höher als gestern. Es erreichte fast wieder sein Hoch der Nacht.",
+   "es": "El oro vuelve a subir. Hacia las 15:55 estaba en 3.573 $, un 1,4 % más que ayer. Casi recuperó su máximo de esta noche."
   },
   {
-   "nl": "Olie staat 5% tot 6% hoger, want Trump overweegt nieuwe aanvallen op Iran. Er is nog niets beslist. Israël riep zijn veiligheidskabinet samen.",
-   "en": "Oil is up 5% to 6%, because Trump is considering new strikes on Iran. Nothing is decided yet. Israel called its security cabinet together.",
-   "fr": "Le pétrole gagne 5 % à 6 %, car Trump envisage de nouvelles frappes contre l'Iran. Rien n'est encore décidé. Israël a réuni son cabinet de sécurité.",
-   "de": "Öl steht 5 % bis 6 % höher, weil Trump neue Angriffe auf den Iran erwägt. Noch ist nichts entschieden. Israel berief sein Sicherheitskabinett ein.",
-   "es": "El petróleo sube entre un 5 % y un 6 %, porque Trump considera nuevos ataques contra Irán. Aún no hay nada decidido. Israel reunió a su gabinete de seguridad."
+   "nl": "Trump heeft nog niet beslist over nieuwe aanvallen op Iran. Het Israëlische veiligheidskabinet vergadert er vandaag over. Olie staat boven $80, ruim 5% hoger.",
+   "en": "Trump has not decided yet on new strikes on Iran. Israel's security cabinet meets about it today. Oil is above $80, up more than 5%.",
+   "fr": "Trump n'a pas encore décidé de nouvelles frappes contre l'Iran. Le cabinet de sécurité israélien se réunit aujourd'hui à ce sujet. Le pétrole dépasse 80 $, en hausse de plus de 5 %.",
+   "de": "Trump hat noch nicht über neue Angriffe auf den Iran entschieden. Israels Sicherheitskabinett berät heute darüber. Öl steht über 80 $, mehr als 5 % höher.",
+   "es": "Trump aún no ha decidido sobre nuevos ataques contra Irán. El gabinete de seguridad de Israel se reúne hoy por ello. El petróleo supera los 80 $, más de un 5 % arriba."
   },
   {
-   "nl": "Goud gaf een deel van zijn winst terug. Na een top van $3.580 vannacht stond het rond 14:10 op $3.556, nog altijd bijna 1% hoger.",
-   "en": "Gold gave back part of its gain. After a high of $3,580 overnight, it was at $3,556 around 14:10, still almost 1% higher.",
-   "fr": "L'or a rendu une partie de ses gains. Après un sommet de 3 580 $ cette nuit, il était à 3 556 $ vers 14:10, toujours en hausse de près de 1 %.",
-   "de": "Gold gab einen Teil seines Gewinns ab. Nach einem Hoch von 3.580 $ in der Nacht stand es gegen 14:10 bei 3.556 $, noch immer fast 1 % höher.",
-   "es": "El oro devolvió parte de su ganancia. Tras un máximo de 3.580 $ esta noche, hacia las 14:10 estaba en 3.556 $, todavía casi un 1 % más arriba."
+   "nl": "De Amerikaanse beurzen openden lager op de laatste handelsdag van 2026. De 10-jaarsrente klom tot 5,17%.",
+   "en": "US stocks opened lower on the last trading day of 2026. The 10-year yield climbed to 5.17%.",
+   "fr": "Les actions américaines ont ouvert en baisse le dernier jour de bourse de 2026. Le taux à 10 ans est monté à 5,17 %.",
+   "de": "Die US-Börsen eröffneten am letzten Handelstag 2026 tiefer. Die 10-Jahres-Rendite stieg auf 5,17 %.",
+   "es": "Las bolsas de EE. UU. abrieron a la baja en el último día de negociación de 2026. El tipo a 10 años subió al 5,17 %."
   }
  ],
  "watch": {
@@ -214,32 +214,32 @@
  ],
  "src": [
   {
+   "n": "Fortune",
+   "u": "https://fortune.com/article/current-price-of-gold-12-31-2026/"
+  },
+  {
+   "n": "Trading Economics",
+   "u": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "n": "JBizNews",
+   "u": "https://jbiznews.com/stocks-open-lower-as-oil-surges-on-2026s-last-day/"
+  },
+  {
+   "n": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+  },
+  {
+   "n": "Israel Hayom",
+   "u": "https://www.israelhayom.com/2026/12/31/israel-fears-iran-will-strike-first-diplomatic-security-cabinet"
+  },
+  {
    "n": "Quartz",
    "u": "https://qz.com/us-jobless-claims-188000-christmas-week-cyberattacks-123126"
   },
   {
-   "n": "Squawk News",
-   "u": "https://squawknews.com/news/1174791-us-jobless-claims-rose-to-188-000-dec-26-week-consensus-190-000-from-182-000-prior-wee"
-  },
-  {
-   "n": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
-  },
-  {
-   "n": "ActionForex",
-   "u": "https://www.actionforex.com/action-insight/market-overview/665504-oil-jolt-revives-inflation-risks-lifts-yields-as-dollar-closes-a-strong-year/"
-  },
-  {
    "n": "Kitco",
    "u": "https://www.kitco.com/price/precious-metals"
-  },
-  {
-   "n": "Asianet Newsable",
-   "u": "https://newsable.asianetnews.com/business/gold-silver-rate-today-prices-recover-on-last-trading-day-of-2026-check-latest-gold-silver-rates-on-december-31-articleshow-mcgbw17"
-  },
-  {
-   "n": "The Private Banker",
-   "u": "https://leprivatebanker.com/2026/12/31/oil-jumps-about-6-on-report-the-u-s-weighs-new-iran-strikes-pushing-the-10-year-yield-to-5-14-on-the-last-day-of-2026/"
   },
   {
    "n": "FXEmpire",
@@ -248,11 +248,11 @@
  ],
  "dir": {
   "w": {
-   "nl": "De grote richting blijft omlaag. Goud herstelde vannacht, maar de rente, de dollar en de olieprijs stijgen samen. Dat maakt het moeilijk voor goud om verder te klimmen.",
-   "en": "The big direction stays down. Gold recovered overnight, but yields, the dollar and oil are rising together. That makes it hard for gold to climb further.",
-   "fr": "La grande direction reste à la baisse. L'or a rebondi cette nuit, mais les taux, le dollar et le pétrole montent ensemble. Il est donc difficile pour l'or de grimper davantage.",
-   "de": "Die große Richtung bleibt abwärts. Gold erholte sich in der Nacht, aber Zinsen, Dollar und Ölpreis steigen zusammen. Das macht es Gold schwer, weiter zu steigen.",
-   "es": "La gran dirección sigue siendo bajista. El oro se recuperó esta noche, pero los tipos, el dólar y el petróleo suben a la vez. Eso le pone difícil al oro seguir subiendo."
+   "nl": "De grote richting blijft omlaag, want de rente en de dollar staan hoog. Vandaag is goud wel sterk. Pas boven $3.600 wordt het herstel geloofwaardiger.",
+   "en": "The big direction stays down, because yields and the dollar are high. Gold is strong today, though. The recovery only becomes more believable above $3,600.",
+   "fr": "La grande direction reste à la baisse, car les taux et le dollar sont élevés. L'or est toutefois solide aujourd'hui. Le rebond ne devient plus crédible qu'au-dessus de 3 600 $.",
+   "de": "Die große Richtung bleibt abwärts, weil Zinsen und Dollar hoch stehen. Heute ist Gold aber stark. Erst über 3.600 $ wird die Erholung glaubwürdiger.",
+   "es": "La gran dirección sigue siendo bajista, porque los tipos y el dólar están altos. Aun así, hoy el oro está fuerte. La recuperación solo será más creíble por encima de 3.600 $."
   },
   "dn": {
    "nl": "goud onder $3.550 zakt. Dan komt de bodem van vannacht op $3.508 in beeld, en daarna $3.427.",
