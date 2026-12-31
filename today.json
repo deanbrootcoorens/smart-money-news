@@ -1,8 +1,8 @@
 {
  "v": 1,
- "at": "2026-12-31T17:01:59+01:00",
+ "at": "2026-12-31T21:01:41+01:00",
  "bias": "bear",
- "price": 3573,
+ "price": 3575,
  "chg": 1.4,
  "drivers": [
   {
@@ -31,7 +31,7 @@
   },
   {
    "k": "y10",
-   "v": "5.17%",
+   "v": "5.19%",
    "t": "bear",
    "w": {
     "nl": "Springt omhoog door de duurdere olie. Het wordt waarschijnlijk het eerste jaareinde boven 5% sinds 2001. Dat maakt goud minder aantrekkelijk.",
@@ -80,40 +80,40 @@
  ],
  "news": [
   {
-   "nl": "Goud klimt weer. Rond 15:55 stond het op $3.573, 1,4% hoger dan gisteren. Het haalde bijna zijn top van vannacht terug.",
-   "en": "Gold is climbing again. Around 15:55 it was at $3,573, up 1.4% from yesterday. It almost got back to last night's high.",
-   "fr": "L'or remonte. Vers 15:55 il était à 3 573 $, en hausse de 1,4 % par rapport à hier. Il est presque revenu à son sommet de cette nuit.",
-   "de": "Gold steigt wieder. Gegen 15:55 stand es bei 3.573 $, 1,4 % höher als gestern. Es erreichte fast wieder sein Hoch der Nacht.",
-   "es": "El oro vuelve a subir. Hacia las 15:55 estaba en 3.573 $, un 1,4 % más que ayer. Casi recuperó su máximo de esta noche."
+   "nl": "Goud sluit 2026 af met een sterke dag. In de laatste cijfers stond het rond $3.575, 1,4% hoger. Eén bron toonde zelfs $3.598. Over het hele jaar verloor goud ongeveer 17%, het slechtste jaar sinds 2013.",
+   "en": "Gold ends 2026 with a strong day. In the latest figures it was around $3,575, up 1.4%. One source even showed $3,598. Over the whole year gold lost about 17%, its worst year since 2013.",
+   "fr": "L'or termine 2026 par une forte journée. Selon les derniers chiffres il était vers 3 575 $, en hausse de 1,4 %. Une source affichait même 3 598 $. Sur l'année, l'or a perdu environ 17 %, sa pire année depuis 2013.",
+   "de": "Gold beendet 2026 mit einem starken Tag. In den letzten Zahlen stand es bei rund 3.575 $, 1,4 % höher. Eine Quelle zeigte sogar 3.598 $. Im ganzen Jahr verlor Gold rund 17 %, das schlechteste Jahr seit 2013.",
+   "es": "El oro cierra 2026 con un día fuerte. En los últimos datos estaba en torno a 3.575 $, un 1,4 % más. Una fuente mostraba incluso 3.598 $. En todo el año perdió cerca de un 17 %, su peor año desde 2013."
   },
   {
-   "nl": "Trump heeft nog niet beslist over nieuwe aanvallen op Iran. Het Israëlische veiligheidskabinet vergadert er vandaag over. Olie staat boven $80, ruim 5% hoger.",
-   "en": "Trump has not decided yet on new strikes on Iran. Israel's security cabinet meets about it today. Oil is above $80, up more than 5%.",
-   "fr": "Trump n'a pas encore décidé de nouvelles frappes contre l'Iran. Le cabinet de sécurité israélien se réunit aujourd'hui à ce sujet. Le pétrole dépasse 80 $, en hausse de plus de 5 %.",
-   "de": "Trump hat noch nicht über neue Angriffe auf den Iran entschieden. Israels Sicherheitskabinett berät heute darüber. Öl steht über 80 $, mehr als 5 % höher.",
-   "es": "Trump aún no ha decidido sobre nuevos ataques contra Irán. El gabinete de seguridad de Israel se reúne hoy por ello. El petróleo supera los 80 $, más de un 5 % arriba."
+   "nl": "Trump zegt dat er nog geen beslissing is over Iran. Volgens de Jerusalem Post beslist hij binnen enkele dagen. Iran dreigt met een grotere oorlog als Amerika aanvalt.",
+   "en": "Trump says there is no decision on Iran yet. According to the Jerusalem Post, he will decide within days. Iran threatens a wider war if the US attacks.",
+   "fr": "Trump dit qu'il n'y a pas encore de décision sur l'Iran. Selon le Jerusalem Post, il tranchera dans les prochains jours. L'Iran menace d'une guerre plus large si les États-Unis attaquent.",
+   "de": "Trump sagt, es gebe noch keine Entscheidung zum Iran. Laut Jerusalem Post entscheidet er in den nächsten Tagen. Der Iran droht mit einem größeren Krieg, falls die USA angreifen.",
+   "es": "Trump dice que aún no hay decisión sobre Irán. Según el Jerusalem Post, decidirá en los próximos días. Irán amenaza con una guerra más amplia si EE. UU. ataca."
   },
   {
-   "nl": "De Amerikaanse beurzen openden lager op de laatste handelsdag van 2026. De 10-jaarsrente klom tot 5,17%.",
-   "en": "US stocks opened lower on the last trading day of 2026. The 10-year yield climbed to 5.17%.",
-   "fr": "Les actions américaines ont ouvert en baisse le dernier jour de bourse de 2026. Le taux à 10 ans est monté à 5,17 %.",
-   "de": "Die US-Börsen eröffneten am letzten Handelstag 2026 tiefer. Die 10-Jahres-Rendite stieg auf 5,17 %.",
-   "es": "Las bolsas de EE. UU. abrieron a la baja en el último día de negociación de 2026. El tipo a 10 años subió al 5,17 %."
+   "nl": "De 10-jaarsrente klom tot 5,19%, want olie staat ongeveer 6% hoger. De Amerikaanse beurzen verloren meer dan 1%.",
+   "en": "The 10-year yield climbed to 5.19%, because oil is up about 6%. US stocks lost more than 1%.",
+   "fr": "Le taux à 10 ans est monté à 5,19 %, car le pétrole gagne environ 6 %. Les actions américaines ont perdu plus de 1 %.",
+   "de": "Die 10-Jahres-Rendite stieg auf 5,19 %, weil Öl rund 6 % höher steht. Die US-Börsen verloren mehr als 1 %.",
+   "es": "El tipo a 10 años subió al 5,19 %, porque el petróleo sube cerca de un 6 %. Las bolsas de EE. UU. perdieron más de un 1 %."
   }
  ],
  "watch": {
-  "nl": "Vandaag komt er geen groot Amerikaans cijfer meer. Nieuws over Iran kan de prijs wel plots laten springen, want er zijn weinig handelaars. Morgen is de markt dicht.",
-  "en": "No major US figure is left today. News about Iran can still make price jump suddenly, because few traders are active. Markets are closed tomorrow.",
-  "fr": "Plus aucun grand chiffre américain aujourd'hui. Une nouvelle sur l'Iran peut quand même faire bondir le prix, car peu de traders sont actifs. Le marché est fermé demain.",
-  "de": "Heute kommt keine große US-Zahl mehr. News zum Iran können den Kurs aber plötzlich springen lassen, weil wenige Händler aktiv sind. Morgen ist der Markt geschlossen.",
-  "es": "Hoy ya no queda ningún gran dato de EE. UU. Una noticia sobre Irán aún puede hacer saltar el precio, porque hay pocos traders. Mañana el mercado está cerrado."
+  "nl": "Morgen en in het weekend is de markt dicht. Komt er dan nieuws over Iran, dan kan goud maandag met een sprong openen. Volgende week is druk: dinsdag de ISM en vrijdag 8 januari het banenrapport.",
+  "en": "Markets are closed tomorrow and over the weekend. If news about Iran comes then, gold can open with a jump on Monday. Next week is busy: the ISM on Tuesday and the jobs report on Friday 8 January.",
+  "fr": "Le marché est fermé demain et ce week-end. Si une nouvelle sur l'Iran tombe entre-temps, l'or peut ouvrir lundi avec un saut. La semaine prochaine est chargée : l'ISM mardi et le rapport sur l'emploi vendredi 8 janvier.",
+  "de": "Morgen und am Wochenende ist der Markt geschlossen. Kommen dann News zum Iran, kann Gold am Montag mit einem Sprung eröffnen. Nächste Woche ist viel los: Dienstag der ISM und am Freitag, 8. Januar, der Arbeitsmarktbericht.",
+  "es": "Mañana y el fin de semana el mercado está cerrado. Si entonces hay noticias sobre Irán, el oro puede abrir el lunes con un salto. La próxima semana es intensa: el ISM el martes y el informe de empleo el viernes 8 de enero."
  },
  "lesson": {
-  "nl": "Oorlogsnieuws helpt goud niet altijd. Als olie duurder wordt, stijgt vaak ook de rente, en die drukt op goud.",
-  "en": "War news does not always help gold. When oil gets pricier, yields often rise too, and they weigh on gold.",
-  "fr": "Les nouvelles de guerre n'aident pas toujours l'or. Quand le pétrole augmente, les taux montent souvent aussi, et ils pèsent sur l'or.",
-  "de": "Kriegsnews helfen Gold nicht immer. Wenn Öl teurer wird, steigen oft auch die Zinsen, und die drücken auf Gold.",
-  "es": "Las noticias de guerra no siempre ayudan al oro. Cuando el petróleo sube, a menudo suben también los tipos, y eso pesa sobre el oro."
+  "nl": "Als de markt dicht is, gaat het nieuws gewoon door. Daardoor kan de prijs na een weekend met een gat openen.",
+  "en": "When markets are closed, the news keeps going. That is why price can open with a gap after a weekend.",
+  "fr": "Quand le marché est fermé, l'actualité continue. Le prix peut donc ouvrir avec un écart après un week-end.",
+  "de": "Wenn der Markt geschlossen ist, gehen die News weiter. Deshalb kann der Kurs nach einem Wochenende mit einer Lücke eröffnen.",
+  "es": "Cuando el mercado está cerrado, las noticias siguen. Por eso el precio puede abrir con un hueco tras un fin de semana."
  },
  "levels": [
   {
@@ -139,36 +139,25 @@
    }
   },
   {
-   "p": 3580,
-   "k": "r",
-   "w": {
-    "nl": "Hoogste punt van vandaag",
-    "en": "Today's high",
-    "fr": "Plus haut du jour",
-    "de": "Hoch von heute",
-    "es": "Máximo de hoy"
-   }
-  },
-  {
    "p": 3550,
    "k": "s",
    "w": {
-    "nl": "Oude weerstand, vannacht gebroken",
-    "en": "Old resistance, broken overnight",
-    "fr": "Ancienne résistance, cassée cette nuit",
-    "de": "Alter Widerstand, in der Nacht gebrochen",
-    "es": "Antigua resistencia, rota esta noche"
+    "nl": "Oude weerstand, donderdag gebroken",
+    "en": "Old resistance, broken on Thursday",
+    "fr": "Ancienne résistance, cassée jeudi",
+    "de": "Alter Widerstand, am Donnerstag gebrochen",
+    "es": "Antigua resistencia, rota el jueves"
    }
   },
   {
    "p": 3508,
    "k": "s",
    "w": {
-    "nl": "Laagste punt van vandaag",
-    "en": "Today's low",
-    "fr": "Plus bas du jour",
-    "de": "Tief von heute",
-    "es": "Mínimo de hoy"
+    "nl": "Laagste punt van donderdag",
+    "en": "Thursday's low",
+    "fr": "Plus bas de jeudi",
+    "de": "Tief von Donnerstag",
+    "es": "Mínimo del jueves"
    }
   },
   {
@@ -199,6 +188,58 @@
    "ac": "188K"
   },
   {
+   "at": "2027-01-04T15:45:00+01:00",
+   "i": "l",
+   "n": {
+    "nl": "PMI industrie VS",
+    "en": "US manufacturing PMI",
+    "fr": "PMI manufacturier US",
+    "de": "US-Industrie-PMI",
+    "es": "PMI manufacturero EE. UU."
+   },
+   "fc": "52.2",
+   "pv": "53.8"
+  },
+  {
+   "at": "2027-01-05T16:00:00+01:00",
+   "i": "h",
+   "n": {
+    "nl": "ISM industrie VS",
+    "en": "US ISM manufacturing",
+    "fr": "ISM manufacturier US",
+    "de": "US-ISM Industrie",
+    "es": "ISM manufacturero EE. UU."
+   },
+   "fc": "55.1",
+   "pv": "55.4"
+  },
+  {
+   "at": "2027-01-06T14:15:00+01:00",
+   "i": "m",
+   "n": {
+    "nl": "ADP-banen VS",
+    "en": "US ADP jobs",
+    "fr": "Emplois ADP US",
+    "de": "US-ADP-Jobs",
+    "es": "Empleo ADP EE. UU."
+   },
+   "fc": "45K",
+   "pv": "76K"
+  },
+  {
+   "at": "2027-01-08T14:30:00+01:00",
+   "i": "h",
+   "n": {
+    "nl": "Banenrapport VS (NFP)",
+    "en": "US jobs report (NFP)",
+    "fr": "Rapport sur l'emploi US (NFP)",
+    "de": "US-Arbeitsmarktbericht (NFP)",
+    "es": "Informe de empleo EE. UU. (NFP)"
+   },
+   "fc": "70K",
+   "pv": "-6K"
+  },
+  {
    "at": "2027-01-27T20:00:00+01:00",
    "i": "h",
    "n": {
@@ -214,45 +255,45 @@
  ],
  "src": [
   {
-   "n": "Fortune",
-   "u": "https://fortune.com/article/current-price-of-gold-12-31-2026/"
-  },
-  {
    "n": "Trading Economics",
    "u": "https://tradingeconomics.com/commodity/gold"
   },
   {
-   "n": "JBizNews",
-   "u": "https://jbiznews.com/stocks-open-lower-as-oil-surges-on-2026s-last-day/"
+   "n": "USAGOLD",
+   "u": "https://www.usagold.com/daily-precious-metals-market-report-december-31-2026/"
   },
   {
-   "n": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+   "n": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/trump-reportedly-says-no-decisions-yet-on-striking-iran-as-israeli-security-cabinet-meets"
   },
   {
-   "n": "Israel Hayom",
-   "u": "https://www.israelhayom.com/2026/12/31/israel-fears-iran-will-strike-first-diplomatic-security-cabinet"
+   "n": "Jerusalem Post",
+   "u": "https://jpost.com/middle-east/iran-news/article-920000"
   },
   {
-   "n": "Quartz",
-   "u": "https://qz.com/us-jobless-claims-188000-christmas-week-cyberattacks-123126"
+   "n": "CNN (KESQ)",
+   "u": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/31/fresh-off-cuba-attack-trump-convenes-cabinet-officials-as-he-seriously-mulls-new-iran-strikes/"
   },
   {
-   "n": "Kitco",
-   "u": "https://www.kitco.com/price/precious-metals"
+   "n": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
   },
   {
-   "n": "FXEmpire",
-   "u": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-weak-7-year-auction-can-gold-clear-3618-1656726"
+   "n": "Admiral Markets",
+   "u": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+  },
+  {
+   "n": "OptiAlpha",
+   "u": "https://opticalpha.net/data/economic-calendar"
   }
  ],
  "dir": {
   "w": {
-   "nl": "De grote richting blijft omlaag, want de rente en de dollar staan hoog. Vandaag is goud wel sterk. Pas boven $3.600 wordt het herstel geloofwaardiger.",
-   "en": "The big direction stays down, because yields and the dollar are high. Gold is strong today, though. The recovery only becomes more believable above $3,600.",
-   "fr": "La grande direction reste à la baisse, car les taux et le dollar sont élevés. L'or est toutefois solide aujourd'hui. Le rebond ne devient plus crédible qu'au-dessus de 3 600 $.",
-   "de": "Die große Richtung bleibt abwärts, weil Zinsen und Dollar hoch stehen. Heute ist Gold aber stark. Erst über 3.600 $ wird die Erholung glaubwürdiger.",
-   "es": "La gran dirección sigue siendo bajista, porque los tipos y el dólar están altos. Aun así, hoy el oro está fuerte. La recuperación solo será más creíble por encima de 3.600 $."
+   "nl": "De grote richting blijft omlaag, want de rente en de dollar staan hoog. Vandaag was goud wel sterk. Pas boven $3.600 wordt het herstel geloofwaardiger. Iran kan alles snel veranderen.",
+   "en": "The big direction stays down, because yields and the dollar are high. Gold was strong today, though. The recovery only becomes more believable above $3,600. Iran can change everything quickly.",
+   "fr": "La grande direction reste à la baisse, car les taux et le dollar sont élevés. L'or a toutefois été solide aujourd'hui. Le rebond ne devient plus crédible qu'au-dessus de 3 600 $. L'Iran peut vite tout changer.",
+   "de": "Die große Richtung bleibt abwärts, weil Zinsen und Dollar hoch stehen. Heute war Gold aber stark. Erst über 3.600 $ wird die Erholung glaubwürdiger. Der Iran kann alles schnell ändern.",
+   "es": "La gran dirección sigue siendo bajista, porque los tipos y el dólar están altos. Aun así, hoy el oro estuvo fuerte. La recuperación solo será más creíble por encima de 3.600 $. Irán puede cambiarlo todo rápido."
   },
   "dn": {
    "nl": "goud onder $3.550 zakt. Dan komt de bodem van vannacht op $3.508 in beeld, en daarna $3.427.",
@@ -262,18 +303,18 @@
    "es": "el oro cae por debajo de 3.550 $. Entonces entra en juego el mínimo de esta noche en 3.508 $, y después 3.427 $."
   },
   "up": {
-   "nl": "goud boven $3.580 klimt en daarna boven $3.600 blijft.",
-   "en": "gold climbs above $3,580 and then stays above $3,600.",
-   "fr": "l'or passe au-dessus de 3 580 $ puis reste au-dessus de 3 600 $.",
-   "de": "Gold über 3.580 $ steigt und danach über 3.600 $ bleibt.",
-   "es": "el oro supera 3.580 $ y luego se mantiene sobre 3.600 $."
+   "nl": "goud boven $3.600 klimt en daarna boven $3.618 blijft.",
+   "en": "gold climbs above $3,600 and then stays above $3,618.",
+   "fr": "l'or passe au-dessus de 3 600 $ puis reste au-dessus de 3 618 $.",
+   "de": "Gold über 3.600 $ steigt und danach über 3.618 $ bleibt.",
+   "es": "el oro supera 3.600 $ y luego se mantiene sobre 3.618 $."
   },
   "wt": {
-   "nl": "goud tussen $3.550 en $3.580 blijft. Met weinig handelaars zijn bewegingen vaker vals.",
-   "en": "gold stays between $3,550 and $3,580. With few traders, moves are more often false.",
-   "fr": "l'or reste entre 3 550 $ et 3 580 $. Avec peu de traders, les mouvements sont plus souvent faux.",
-   "de": "Gold zwischen 3.550 $ und 3.580 $ bleibt. Mit wenigen Händlern sind Bewegungen öfter falsch.",
-   "es": "el oro sigue entre 3.550 $ y 3.580 $. Con pocos traders, los movimientos son más a menudo falsos."
+   "nl": "goud tussen $3.550 en $3.600 blijft, of zolang de markt dicht is.",
+   "en": "gold stays between $3,550 and $3,600, or while the market is closed.",
+   "fr": "l'or reste entre 3 550 $ et 3 600 $, ou tant que le marché est fermé.",
+   "de": "Gold zwischen 3.550 $ und 3.600 $ bleibt, oder solange der Markt geschlossen ist.",
+   "es": "el oro sigue entre 3.550 $ y 3.600 $, o mientras el mercado esté cerrado."
   }
  }
 }
